@@ -1,8 +1,8 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.1.0/TraXcript-Setup-0.1.0.exe",
-  "sha256": "c287aaed133875fece1528e9674f4c493a97b9c44450c4b2ffa071d215bd8a3d",
-  "notes": "İlk sürüm.",
-  "released_at": "2026-12-04T12:22:41Z"
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.2.0/TraXcript-Setup-0.2.0.exe",
+  "sha256": "0df4dccc6b113c82a7777690da4dc71bc67368732b6abb3acfa20ab402ba1bb3",
+  "notes": "Otomatik güncelleme testi; belgeler ve sürüm bilgisi güncellendi.",
+  "released_at": "2026-12-04T13:11:37Z"
 }
