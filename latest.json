@@ -1,9 +1,9 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.3.0/TraXcript-Setup-0.3.0.exe",
-  "sha256": "71bbebaaa83b7fe9037cf180dd4dc508404ad94a7b9fc7631dc423af35dff115",
-  "notes": "Kararlılık ve iç iyileştirmeler. / Stability & internal improvements.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.4.0/TraXcript-Setup-0.4.0.exe",
+  "sha256": "cfe8ea3d0cadca48fd190e879b90f14c8c3bfd7d4b6cdbc61be0bd4c10c26d7d",
+  "notes": "Lisanslama devrede: uygulama artık bir lisans anahtarıyla etkinleştirilir. / Licensing is live: the app is now unlocked with a license key.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-04T16:25:24Z"
+  "released_at": "2026-12-06T10:38:24Z"
 }
