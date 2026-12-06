@@ -1,9 +1,9 @@
 {
-  "version": "0.4.1",
+  "version": "0.4.2",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.4.1/TraXcript-Setup-0.4.1.exe",
-  "sha256": "dee8a708e7c351a83f5259dfc9c0886a791df2389d6fc6cc5ff41923d9bb2f5f",
-  "notes": "İptal/süre dolumu artık yeniden başlatmada da uygulanıyor; uyarı okunabilir; çoklu-monitör düzeltmesi. / Revoked/expired licenses now enforced across restarts; readable warning; multi-monitor fix.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.4.2/TraXcript-Setup-0.4.2.exe",
+  "sha256": "bc9c25ff32a48a174451e9c898f0ccf2cec2f8672ea2087269975e64003cd5d6",
+  "notes": "Daha hızlı ve kurcalanmaya karşı daha dayanıklı lisans denetimi: 5 dk'da bir kontrol, açılışta anında, 15 dk çevrimdışı tolerans; iş başlatılırken süre yeniden kontrol ediliyor; bağımsız watchdog + monotonik süre; lisans olayları log'a yazılıyor. / Faster, tamper-resistant licensing: 5-min checks, immediate on launch, 15-min offline grace; deadline re-checked when starting work; independent watchdog + monotonic runtime; license events logged.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-06T12:26:16Z"
+  "released_at": "2026-12-06T20:41:50Z"
 }
