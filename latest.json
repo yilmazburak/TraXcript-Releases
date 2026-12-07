@@ -1,9 +1,9 @@
 {
-  "version": "0.4.2",
+  "version": "0.4.3",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.4.2/TraXcript-Setup-0.4.2.exe",
-  "sha256": "bc9c25ff32a48a174451e9c898f0ccf2cec2f8672ea2087269975e64003cd5d6",
-  "notes": "Daha hızlı ve kurcalanmaya karşı daha dayanıklı lisans denetimi: 5 dk'da bir kontrol, açılışta anında, 15 dk çevrimdışı tolerans; iş başlatılırken süre yeniden kontrol ediliyor; bağımsız watchdog + monotonik süre; lisans olayları log'a yazılıyor. / Faster, tamper-resistant licensing: 5-min checks, immediate on launch, 15-min offline grace; deadline re-checked when starting work; independent watchdog + monotonic runtime; license events logged.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.4.3/TraXcript-Setup-0.4.3.exe",
+  "sha256": "ba67c102cf3308d03c40e8bf186815671ec19547aa0df8ddcc195292348c605c",
+  "notes": "Terminaldeki lisans satırları artık renkli LICENSE rozetleriyle gösteriliyor; doğru anahtar girildiğinde kabul edildiği, lisansın ne zaman biteceği ve sonraki kontrol bilgisiyle birlikte terminale yazılıyor. / License lines now show as colored LICENSE badges; a valid key is confirmed in the terminal with the license expiry and next-check info.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-06T20:41:50Z"
+  "released_at": "2026-12-07T04:36:51Z"
 }
