@@ -1,9 +1,9 @@
 {
-  "version": "0.4.3",
+  "version": "0.4.4",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.4.3/TraXcript-Setup-0.4.3.exe",
-  "sha256": "ba67c102cf3308d03c40e8bf186815671ec19547aa0df8ddcc195292348c605c",
-  "notes": "Terminaldeki lisans satırları artık renkli LICENSE rozetleriyle gösteriliyor; doğru anahtar girildiğinde kabul edildiği, lisansın ne zaman biteceği ve sonraki kontrol bilgisiyle birlikte terminale yazılıyor. / License lines now show as colored LICENSE badges; a valid key is confirmed in the terminal with the license expiry and next-check info.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.4.4/TraXcript-Setup-0.4.4.exe",
+  "sha256": "deb0fddab2e0f85d84b598bf0c40d527a2443721a531ae305047823f22a343cb",
+  "notes": "Farklı kayıtlardan birleştirilen kliplerin dışa aktarımındaki siyah görüntü sorunu düzeltildi; çevrimdışı 15 dk tolerans dolunca iş çalışsa bile uygulama anında kilitleniyor. / Fixed black video when exporting clips assembled from different recordings; the app now locks immediately when the 15-min offline grace is spent, even mid-transcription.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-07T04:36:51Z"
+  "released_at": "2026-12-08T00:00:00Z"
 }
