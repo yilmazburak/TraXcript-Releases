@@ -1,9 +1,9 @@
 {
-  "version": "0.4.5",
+  "version": "0.4.6",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.4.5/TraXcript-Setup-0.4.5.exe",
-  "sha256": "40cc00e31913b9886ee81ffd32bdbd545161c2e241f806b5260b5c3e8fa05bf0",
-  "notes": "Rail'e yeni bir \"Hakkında\" düğmesi eklendi (Ayarlar'ın altında): yapımcı/sürüm, bu makinenin lisans bilgileri ve durumu, ve isteğe bağlı \"Güncellemeleri denetle\" düğmesi. Başlat/durdur ikonu artık bağlama duyarlı: Ana sayfada sağ panel açıkken gizli, kapalıyken görünür; diğer sekmelerde her zaman görünür. / New \"About\" button on the rail (under Settings): maker/version, this machine's license details and status, and an on-demand \"Check for updates\" button. The start/stop icon is now context-aware: hidden on Home while the side panel is open, shown when it is collapsed, and always shown on other tabs.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.4.6/TraXcript-Setup-0.4.6.exe",
+  "sha256": "c9c9a74572785a0c76023fde0dff3e87f792dd07fbeed45f4622fe27d89f5127",
+  "notes": "Hakkında artık ayrı pencere değil, panelin içinde bir sekme (Ayarlar'ın altında): uygulama/sürüm, \"© yıl · yapımcı\", bu makinenin lisans bilgisi ve durumu, ve \"Güncellemeleri denetle\". Ayrıca uygulama lisans yoklamasıyla yalnızca sayısal anonim kullanım sayaçları bildiriyor (çalıştırma, motor süresi, dosya, dışa aktarım); isim/yol/metin/içerik gönderilmez. / About is now a tab inside the panel (under Settings): app/version, \"© year · author\", this machine's license info and status, and \"Check for updates\". The app also reports numeric-only anonymous usage counters with its license check-in (runs, engine time, files, exports); no names, paths, text or content are sent.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-09T06:52:12Z"
+  "released_at": "2026-12-09T09:36:30Z"
 }
