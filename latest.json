@@ -1,9 +1,9 @@
 {
-  "version": "0.5.1",
+  "version": "0.5.2",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.5.1/TraXcript-Setup-0.5.1.exe",
-  "sha256": "9771ec2bb661273db175b1a759392744cb162d674c51242b65c59e7c02b71865",
-  "notes": "\"Güncellemeleri denetle\" artık yeni sürümü saniyeler içinde görüyor; manifest kenar önbelleğine takılmayan bir uç noktadan çekiliyor. / \"Check for updates\" now reflects a new release within seconds; the manifest is fetched through an endpoint that isn't edge-cached.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.5.2/TraXcript-Setup-0.5.2.exe",
+  "sha256": "98b931b4e1781b0dc630ed90b59f409a2339c31b13a2f9aa5e65f4c4e3839ad4",
+  "notes": "Arama artık Türkçe harfleri tanıyor (\"ırak\" → \"Irak\"); Türkçe tuşlar kısayol atanabiliyor; yuvarlak düğme köşeleri ve uygulama ikonu düzeltildi. / Search now understands Turkish letters; Turkish keys can be bound as shortcuts; round-button corners and the app icon are fixed.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-10T14:55:35Z"
+  "released_at": "2026-12-10T15:28:23Z"
 }
