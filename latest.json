@@ -1,9 +1,9 @@
 {
-  "version": "0.4.10",
+  "version": "0.4.11",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.4.10/TraXcript-Setup-0.4.10.exe",
-  "sha256": "16c288d5d39c363b07db9c362aa8d901713abe894c76c4b5c1a59083064c89ad",
-  "notes": "Ayarlar sekmesi katlanabilir kategorilere ayrıldı (Görünüm, Motor, İzleme, SRT, Video); aç/kapa satırları tek satırda; Watermark \"+\" kartlarla hizalı. / The Settings tab is organised into collapsible categories; on/off rows sit on one line; the Watermarks \"+\" lines up with the cards.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.4.11/TraXcript-Setup-0.4.11.exe",
+  "sha256": "5a78b18c0322c976fbe1f85f0fe8d1dea16ed7619f2537b701a5ed6e8b66f47c",
+  "notes": "Düzenleyici iki sütunlu oldu (video önizleme + buton paneli, Ayarlar'dan sağ/sol değiştirilebilir); J/K/L shuttle'da her ileri hızda ve geri sarımda ses artık perdesini koruyor; oynat/duraklat hep 1×'ten devam ediyor; elle güncelleme denetimi anında. / The trim editor is now two columns (video preview + button panel, swappable via Settings); J/K/L shuttle keeps natural pitch at every forward speed and reverse now has audio; play/pause always resumes at 1×; the manual update check is instant.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-10T09:49:53Z"
+  "released_at": "2026-12-10T12:04:44Z"
 }
