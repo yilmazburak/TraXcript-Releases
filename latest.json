@@ -1,9 +1,9 @@
 {
-  "version": "0.5.4",
+  "version": "0.5.5",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.5.4/TraXcript-Setup-0.5.4.exe",
-  "sha256": "5fb2835b0adf3148e0a8ca5e08248b91f93e53339da11e2fc6760f559c2bcd74",
-  "notes": "Kısayol kaydederken oynatma tetiklenmiyor; araç düğmelerinin arkasındaki koyu şerit kaldırıldı; doğru uygulama ikonu; varsayılan kurulum Videos klasörü; kurulumda KVKK/kullanıcı sözleşmesi. / Recording a shortcut no longer triggers playback; dark strip behind tool buttons removed; correct app icon; installs into Videos by default; user agreement/KVKK notice at install.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.5.5/TraXcript-Setup-0.5.5.exe",
+  "sha256": "4acbd7f0ff58987c194f36ec418f2afbc0146eb06c4431de0802634c1c61b56c",
+  "notes": "Uygulama ikonu artık doğru görünüyor; kurulum sözleşmesi kurulum diline göre (düzgün Türkçe); araç satırları yuvarlak arka planını koruyor (sol köşe taşması yok); Ayarlardaki tekrar eden sürüm satırı kaldırıldı. / App icon now shows correctly; install agreement follows the installer language (proper Turkish); tool rows keep a rounded background (no left corner bleed); duplicate version line removed from Settings.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-10T16:22:04Z"
+  "released_at": "2026-12-10T16:49:27Z"
 }
