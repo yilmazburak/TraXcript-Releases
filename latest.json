@@ -1,9 +1,9 @@
 {
-  "version": "0.5.5",
+  "version": "0.5.6",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.5.5/TraXcript-Setup-0.5.5.exe",
-  "sha256": "4acbd7f0ff58987c194f36ec418f2afbc0146eb06c4431de0802634c1c61b56c",
-  "notes": "Uygulama ikonu artık doğru görünüyor; kurulum sözleşmesi kurulum diline göre (düzgün Türkçe); araç satırları yuvarlak arka planını koruyor (sol köşe taşması yok); Ayarlardaki tekrar eden sürüm satırı kaldırıldı. / App icon now shows correctly; install agreement follows the installer language (proper Turkish); tool rows keep a rounded background (no left corner bleed); duplicate version line removed from Settings.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.5.6/TraXcript-Setup-0.5.6.exe",
+  "sha256": "af6bebbce00e2874b67c3b6d082d74e1d28b1ec9d838a277e5c43566c6031287",
+  "notes": "Uygulama ikonu artık kısayolda, Başlat menüsünde ve exe'de görünüyor; ilk açılışta (sözleşmeyi kabul etmemiş makinelerde) kendi dilinde kullanıcı sözleşmesi/KVKK onayı isteniyor. / App icon now shows on the shortcut, Start menu and exe; on first run (machines that haven't accepted) the user agreement/KVKK notice is shown in your language for acceptance.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-10T16:49:27Z"
+  "released_at": "2026-12-10T19:55:44Z"
 }
