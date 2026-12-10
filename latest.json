@@ -1,9 +1,9 @@
 {
-  "version": "0.5.0",
+  "version": "0.5.1",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.5.0/TraXcript-Setup-0.5.0.exe",
-  "sha256": "ff4333f074106051d53683f416aca41a8c079f9d7f1a869002718ac758d56139",
-  "notes": "Değiştirilebilir klavye kısayolları: Ayarlar'ın üstündeki yeni sekmeden her tuşu yeniden atayabilirsiniz. Düzenleyici paneli SEÇİM ve ARAÇLAR kartlarına ayrıldı; Videoya sığdır ve Ses videonun altına taşındı; 'Seçimden yeniden al' araçların en üstünde. / Remappable keyboard shortcuts: a new tab above Settings lets you reassign any key. The editor panel is split into SELECTION and TOOLS cards; Fit and Volume moved under the video; 'Rebuild from selection' sits at the top of the tools.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.5.1/TraXcript-Setup-0.5.1.exe",
+  "sha256": "9771ec2bb661273db175b1a759392744cb162d674c51242b65c59e7c02b71865",
+  "notes": "\"Güncellemeleri denetle\" artık yeni sürümü saniyeler içinde görüyor; manifest kenar önbelleğine takılmayan bir uç noktadan çekiliyor. / \"Check for updates\" now reflects a new release within seconds; the manifest is fetched through an endpoint that isn't edge-cached.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-10T14:17:43Z"
+  "released_at": "2026-12-10T14:55:35Z"
 }
