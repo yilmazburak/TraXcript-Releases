@@ -1,9 +1,9 @@
 {
-  "version": "0.5.6",
+  "version": "0.5.7",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.5.6/TraXcript-Setup-0.5.6.exe",
-  "sha256": "af6bebbce00e2874b67c3b6d082d74e1d28b1ec9d838a277e5c43566c6031287",
-  "notes": "Uygulama ikonu artık kısayolda, Başlat menüsünde ve exe'de görünüyor; ilk açılışta (sözleşmeyi kabul etmemiş makinelerde) kendi dilinde kullanıcı sözleşmesi/KVKK onayı isteniyor. / App icon now shows on the shortcut, Start menu and exe; on first run (machines that haven't accepted) the user agreement/KVKK notice is shown in your language for acceptance.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.5.7/TraXcript-Setup-0.5.7.exe",
+  "sha256": "3fcb5cdaa5d9aa7195fefb8489ad65f10801968ee23ff9de5b1c7bc5fca966d0",
+  "notes": "Kurulumda sözleşmeyi kabul ettiyseniz açılışta tekrar sorulmuyor; İngilizce metinden KVKK ibaresi çıkarıldı (GDPR kaldı); yeniden kurulumda kullanım istatistikleriniz sunucuda sıfırlanmıyor. / No more double agreement prompt if accepted at install; English notice drops the KVKK label (keeps GDPR); your usage stats no longer reset on the server after a reinstall.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-10T19:55:44Z"
+  "released_at": "2026-12-10T20:54:58Z"
 }
