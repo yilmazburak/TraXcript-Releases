@@ -1,9 +1,9 @@
 {
-  "version": "0.4.9",
+  "version": "0.4.10",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.4.9/TraXcript-Setup-0.4.9.exe",
-  "sha256": "3c1bf81913893bfb7a1166fc64e5f268003b15e40b5bc825a8d5d35a89430b8f",
-  "notes": "Güncelleme sonrası program kendini yeniden başlatıyor; Motoru Başlat düğmesi indirme/yükleme sırasında ilerleme gösteriyor; Watermarks \"+\" kartlarla hizalı; güncelleme penceresi sadeleşti. / The app relaunches itself after an update; the Start-engine button shows download/load progress; the Watermarks \"+\" lines up with the cards; the update prompt is tidier.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.4.10/TraXcript-Setup-0.4.10.exe",
+  "sha256": "16c288d5d39c363b07db9c362aa8d901713abe894c76c4b5c1a59083064c89ad",
+  "notes": "Ayarlar sekmesi katlanabilir kategorilere ayrıldı (Görünüm, Motor, İzleme, SRT, Video); aç/kapa satırları tek satırda; Watermark \"+\" kartlarla hizalı. / The Settings tab is organised into collapsible categories; on/off rows sit on one line; the Watermarks \"+\" lines up with the cards.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-10T09:10:03Z"
+  "released_at": "2026-12-10T09:49:53Z"
 }
