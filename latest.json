@@ -1,9 +1,9 @@
 {
-  "version": "0.4.11",
+  "version": "0.5.0",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.4.11/TraXcript-Setup-0.4.11.exe",
-  "sha256": "5a78b18c0322c976fbe1f85f0fe8d1dea16ed7619f2537b701a5ed6e8b66f47c",
-  "notes": "Düzenleyici iki sütunlu oldu (video önizleme + buton paneli, Ayarlar'dan sağ/sol değiştirilebilir); J/K/L shuttle'da her ileri hızda ve geri sarımda ses artık perdesini koruyor; oynat/duraklat hep 1×'ten devam ediyor; elle güncelleme denetimi anında. / The trim editor is now two columns (video preview + button panel, swappable via Settings); J/K/L shuttle keeps natural pitch at every forward speed and reverse now has audio; play/pause always resumes at 1×; the manual update check is instant.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.5.0/TraXcript-Setup-0.5.0.exe",
+  "sha256": "ff4333f074106051d53683f416aca41a8c079f9d7f1a869002718ac758d56139",
+  "notes": "Değiştirilebilir klavye kısayolları: Ayarlar'ın üstündeki yeni sekmeden her tuşu yeniden atayabilirsiniz. Düzenleyici paneli SEÇİM ve ARAÇLAR kartlarına ayrıldı; Videoya sığdır ve Ses videonun altına taşındı; 'Seçimden yeniden al' araçların en üstünde. / Remappable keyboard shortcuts: a new tab above Settings lets you reassign any key. The editor panel is split into SELECTION and TOOLS cards; Fit and Volume moved under the video; 'Rebuild from selection' sits at the top of the tools.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-10T12:04:44Z"
+  "released_at": "2026-12-10T14:17:43Z"
 }
