@@ -1,9 +1,9 @@
 {
-  "version": "0.4.7",
+  "version": "0.4.8",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.4.7/TraXcript-Setup-0.4.7.exe",
-  "sha256": "a62047987faedd8574dccffc6aabed1d631e7db3419e75867aa69b63baa0f2fc",
-  "notes": "Lisans yoklamaları artık anonim makine kimliği ve kullanım sayaçlarının yanında bilgisayar adını ve Windows kullanıcı adını da bildiriyor; böylece bir lisans kişinin farklı bilgisayarlarında ayırt edilebiliyor (dosya yolu/metin/içerik yine gönderilmez). Ayrıca motor süresi sayımı sert kapanmaya dayanıklı hale geldi: süre çalışırken düzenli yazılıyor, X'ten veya Görev Yöneticisi'nden kapatınca kaybolmuyor. / License check-ins now also report the computer name and Windows user name alongside the anonymous machine id and usage counters, so a license can be told apart across a person's computers (no paths/text/content are sent). Engine-time counting is now crash-resilient: it is written out periodically and survives closing via the window's X or Task Manager.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.4.8/TraXcript-Setup-0.4.8.exe",
+  "sha256": "6b64cf8b19e433aa086427cceaea26339fa95f20ed9341f90ae21d84399437f3",
+  "notes": "Hakkında sekmesi artık çerçeveli TraXcript logosunu alt tarafta ortalanmış gösteriyor, içerik diğer sekmelerle hizalı ve \"En güncel sürüm\" yazısı \"Güncellemeleri denetle\" düğmesinin altında (düğme artık kaymıyor). Önizlemede J/K/L hız kısayolları: L hızlandırır (1×→2×→4×→8×), J yavaşlatır ve geri sarmaya iner (Duraklat→-1×→-2×→-4×→-8×), K oynat/duraklat; ileri sesli, geri sarma sessiz. Ayrıca açılışta lisans doğrulaması artık arka planda sessizce yapılıyor; kilit ekranı yalnızca gerçekten gerekliyse çıkıyor, her açılışta yanıp sönmüyor. / The About tab now shows the framed TraXcript logo centered at the bottom, its content is aligned with the other tabs, and the \"Up to date\" line sits below the \"Check for updates\" button (no more layout jump). New J/K/L shuttle in the preview: L speeds up (1×→2×→4×→8×), J slows down and into reverse (Pause→-1×→-2×→-4×→-8×), K toggles play/pause; forward has audio, reverse is silent. Also, the startup license re-check now runs silently in the background; the lock screen only appears when truly needed instead of flashing on every launch.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-09T10:31:41Z"
+  "released_at": "2026-12-10T04:34:48Z"
 }
