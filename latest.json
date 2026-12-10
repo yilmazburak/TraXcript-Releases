@@ -1,9 +1,9 @@
 {
-  "version": "0.5.2",
+  "version": "0.5.4",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.5.2/TraXcript-Setup-0.5.2.exe",
-  "sha256": "98b931b4e1781b0dc630ed90b59f409a2339c31b13a2f9aa5e65f4c4e3839ad4",
-  "notes": "Arama artık Türkçe harfleri tanıyor (\"ırak\" → \"Irak\"); Türkçe tuşlar kısayol atanabiliyor; yuvarlak düğme köşeleri ve uygulama ikonu düzeltildi. / Search now understands Turkish letters; Turkish keys can be bound as shortcuts; round-button corners and the app icon are fixed.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.5.4/TraXcript-Setup-0.5.4.exe",
+  "sha256": "5fb2835b0adf3148e0a8ca5e08248b91f93e53339da11e2fc6760f559c2bcd74",
+  "notes": "Kısayol kaydederken oynatma tetiklenmiyor; araç düğmelerinin arkasındaki koyu şerit kaldırıldı; doğru uygulama ikonu; varsayılan kurulum Videos klasörü; kurulumda KVKK/kullanıcı sözleşmesi. / Recording a shortcut no longer triggers playback; dark strip behind tool buttons removed; correct app icon; installs into Videos by default; user agreement/KVKK notice at install.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-10T15:28:23Z"
+  "released_at": "2026-12-10T16:22:04Z"
 }
