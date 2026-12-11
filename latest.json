@@ -1,9 +1,9 @@
 {
-  "version": "0.5.7",
+  "version": "0.5.8",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.5.7/TraXcript-Setup-0.5.7.exe",
-  "sha256": "3fcb5cdaa5d9aa7195fefb8489ad65f10801968ee23ff9de5b1c7bc5fca966d0",
-  "notes": "Kurulumda sözleşmeyi kabul ettiyseniz açılışta tekrar sorulmuyor; İngilizce metinden KVKK ibaresi çıkarıldı (GDPR kaldı); yeniden kurulumda kullanım istatistikleriniz sunucuda sıfırlanmıyor. / No more double agreement prompt if accepted at install; English notice drops the KVKK label (keeps GDPR); your usage stats no longer reset on the server after a reinstall.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.5.8/TraXcript-Setup-0.5.8.exe",
+  "sha256": "28419ad933235a0ff5f13a3bd0243d22e6b7e58ee17e22d49e9b981ce25d9a83",
+  "notes": "Tam ekran düğmesi artık gerçek tam ekran: üstteki küçült/kapat satırı gizlenir ve pencere Windows görev çubuğu dahil tüm ekranı kaplar; Esc veya F11 ile geri dönülür. / The fullscreen button now gives true fullscreen: the top minimise/close row is hidden and the window covers the whole screen including the Windows taskbar; Esc or F11 returns.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-10T20:54:58Z"
+  "released_at": "2026-12-11T08:59:26Z"
 }
