@@ -1,9 +1,9 @@
 {
-  "version": "0.5.8",
+  "version": "0.5.9",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.5.8/TraXcript-Setup-0.5.8.exe",
-  "sha256": "28419ad933235a0ff5f13a3bd0243d22e6b7e58ee17e22d49e9b981ce25d9a83",
-  "notes": "Tam ekran düğmesi artık gerçek tam ekran: üstteki küçült/kapat satırı gizlenir ve pencere Windows görev çubuğu dahil tüm ekranı kaplar; Esc veya F11 ile geri dönülür. / The fullscreen button now gives true fullscreen: the top minimise/close row is hidden and the window covers the whole screen including the Windows taskbar; Esc or F11 returns.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.5.9/TraXcript-Setup-0.5.9.exe",
+  "sha256": "3aeaaea7fe3d23cb340ffe148e1b38f9115ab5fcdc040ec3c36bd2f97aa0d769",
+  "notes": "Lisans sunucusu, projenin kendi kalıcı adresine (dashboard.traxcript.com) taşındı. Tamamen iç bir değişiklik; uygulamayı kullanma şeklinizde hiçbir şey değişmez ve lisansınız eskisi gibi çalışmaya devam eder. / The license server moved to the project's own permanent address (dashboard.traxcript.com). Purely internal; nothing about how you use the app changes and your license keeps working exactly as before.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-11T08:59:26Z"
+  "released_at": "2026-12-11T10:49:45Z"
 }
