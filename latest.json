@@ -1,9 +1,9 @@
 {
-  "version": "0.6.3",
+  "version": "0.6.4",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.6.3/TraXcript-Setup-0.6.3.exe",
-  "sha256": "05ddb18e2ba3047bac92351e0a0c193f051830186e3e14895e20636fdfe92989",
-  "notes": "Yeni gradient görünüme küçük bir rötuş. En üstteki pencere başlık çubuğu artık çerçevenin geri kalanıyla aynı ince gri gradienti taşıyor; böylece simge rayı, LOGS başlığı ve video editörü sekmesiyle uyumlu. Rayın gradienti iç kenarında artık o kadar açık griye çıkmıyor, normal panel grisinde kalıyor; böylece göze batmadan içeriğin yanında sakince duruyor. / A small finish on the new gradient look. The top window title bar now carries the same subtle grey gradient as the rest of the frame, matching the icon rail, the LOGS header and the video editor tab. The icon rail's gradient no longer brightens to such a light grey on its inner edge — it settles on the normal panel grey, so it sits quietly beside the content.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.6.4/TraXcript-Setup-0.6.4.exe",
+  "sha256": "338d87d94086f577d7d3b58abba400afc84bdc057fe6a7e0877415fff3aa588d",
+  "notes": "Hatalar ve dar ekranlarda daha temiz bir editör düzeni. Video editörü açıkken Ayarlar'dan görünümü değiştirmek bazen çekmeceyi kaybediyordu, artık düzeltildi. Alt-üst düzende VİDEO EDİTÖRÜ sekmesi editörün üst kenarına taşındı ve çekmece açılırken içeri doğru hareket ediyor. Dikey ekranlarda export kontrolleri videonun sağına taşındı; böylece önizleme artık tüm genişliğe yayılmıyor. Alt-üst / yan yana görünüm ayarı Ayarlar'da Görünüm bölümüne taşındı. / Fixes and a cleaner editor layout on narrow screens. Switching the stream layout from Settings with the editor open could make the drawer vanish — now fixed. In the stacked layout the VIDEO EDITOR tab moved to the editor's top edge and travels inward as the drawer opens. On portrait screens the export controls now sit in a column to the right of the video, so the preview is no longer stretched full-width. The stacked / side-by-side setting moved into Appearance in Settings.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-18T06:27:16Z"
+  "released_at": "2026-12-18T11:37:59Z"
 }
