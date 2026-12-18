@@ -1,9 +1,9 @@
 {
-  "version": "0.6.2",
+  "version": "0.6.3",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.6.2/TraXcript-Setup-0.6.2.exe",
-  "sha256": "a180a155d83802dc599774f0e4eb499077b4382b1cd9560ff8f1371ac86d1ef6",
-  "notes": "Düzenleyicide bir rötuş turu. Pencere başlık çubuğu, sol simge rayı ve LOGS başlığı artık video editörü sekmesiyle aynı ince gri gradienti taşıyor; terminal paneli LOGS olarak adlandırıldı ve başlık yazısındaki kutu kaldırıldı. Ayrı yeniden-oluştur düğmesi kaldırıldı — farklı bir seçim için satırları seçip video düğmesine yeniden basın. Side-by-side düzenleyicide dışa aktarma kontrolleri iki satıra bölünüyor ve hedef alanı dosya adından daha geniş. / A polish pass on the editor. The title bar, the icon rail and the LOGS header now share the same subtle grey gradient as the video editor tab; the terminal panel is renamed LOGS and its header text is no longer boxed in. The separate rebuild button was removed — to work on a different selection, pick the lines and press the video button again. In the side-by-side editor the export controls wrap onto two rows and the destination field is wider than the file name.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.6.3/TraXcript-Setup-0.6.3.exe",
+  "sha256": "05ddb18e2ba3047bac92351e0a0c193f051830186e3e14895e20636fdfe92989",
+  "notes": "Yeni gradient görünüme küçük bir rötuş. En üstteki pencere başlık çubuğu artık çerçevenin geri kalanıyla aynı ince gri gradienti taşıyor; böylece simge rayı, LOGS başlığı ve video editörü sekmesiyle uyumlu. Rayın gradienti iç kenarında artık o kadar açık griye çıkmıyor, normal panel grisinde kalıyor; böylece göze batmadan içeriğin yanında sakince duruyor. / A small finish on the new gradient look. The top window title bar now carries the same subtle grey gradient as the rest of the frame, matching the icon rail, the LOGS header and the video editor tab. The icon rail's gradient no longer brightens to such a light grey on its inner edge — it settles on the normal panel grey, so it sits quietly beside the content.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-18T05:27:29Z"
+  "released_at": "2026-12-18T06:27:16Z"
 }
