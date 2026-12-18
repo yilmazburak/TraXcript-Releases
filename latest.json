@@ -1,9 +1,9 @@
 {
-  "version": "0.6.1",
+  "version": "0.6.2",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.6.1/TraXcript-Setup-0.6.1.exe",
-  "sha256": "385129cfa68da8dbe0391f4e8189748b2507b17eb4661b4e69c9485c377c53a9",
-  "notes": "Klip düzenleyici artık kalıcı, katlanabilir bir VİDEO EDİTÖRÜ paneli: varsayılan olarak açık gelir, pencerenize göre transkriptin yanına ya da altına yerleşir ve açık/kapalı durumunu hatırlar. Klip getirmek için transkriptten satır seçip tek video düğmesine basın; düzen daha derli toplu (video en büyük, çerçeveli zaman çizelgesi, iki ucunda uzun BAŞ/SON tutamaçları). / The clip editor is now a permanent, collapsible VIDEO EDITOR panel: open by default, docked beside or below the transcript to fit your window, remembering its open/closed state. Select transcript lines and press the single video button to bring a clip in; the layout is tidier (video largest, framed timeline, tall mark-IN/OUT grips).\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.6.2/TraXcript-Setup-0.6.2.exe",
+  "sha256": "a180a155d83802dc599774f0e4eb499077b4382b1cd9560ff8f1371ac86d1ef6",
+  "notes": "Düzenleyicide bir rötuş turu. Pencere başlık çubuğu, sol simge rayı ve LOGS başlığı artık video editörü sekmesiyle aynı ince gri gradienti taşıyor; terminal paneli LOGS olarak adlandırıldı ve başlık yazısındaki kutu kaldırıldı. Ayrı yeniden-oluştur düğmesi kaldırıldı — farklı bir seçim için satırları seçip video düğmesine yeniden basın. Side-by-side düzenleyicide dışa aktarma kontrolleri iki satıra bölünüyor ve hedef alanı dosya adından daha geniş. / A polish pass on the editor. The title bar, the icon rail and the LOGS header now share the same subtle grey gradient as the video editor tab; the terminal panel is renamed LOGS and its header text is no longer boxed in. The separate rebuild button was removed — to work on a different selection, pick the lines and press the video button again. In the side-by-side editor the export controls wrap onto two rows and the destination field is wider than the file name.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-17T21:56:52Z"
+  "released_at": "2026-12-18T05:27:29Z"
 }
