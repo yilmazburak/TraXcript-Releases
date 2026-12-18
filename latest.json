@@ -1,9 +1,9 @@
 {
-  "version": "0.6.0",
+  "version": "0.6.1",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.6.0/TraXcript-Setup-0.6.0.exe",
-  "sha256": "55bdec4686c41850f75797a4a0251aaaf71b7badb1c22e6b13dbaeb85753577d",
-  "notes": "Klip düzenleyiciye yeni bir yerleşim seçeneği eklendi: 'Önizleme yerleşimi' (Ayarlar → Video çıktı). 'Transkriptin yanında' ile transkript solda, video önizlemesi sağda açılır (video üstte, kontroller altta); varsayılan 'Transkriptin altında' aynı kalır ve istediğiniz zaman geçebilirsiniz. / A new 'Preview placement' setting (Settings → Video export) for the clip editor. 'Beside transcript' opens the transcript on the left and the preview on the right (video on top, controls below); the default 'Below transcript' is unchanged and you can switch anytime.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.6.1/TraXcript-Setup-0.6.1.exe",
+  "sha256": "385129cfa68da8dbe0391f4e8189748b2507b17eb4661b4e69c9485c377c53a9",
+  "notes": "Klip düzenleyici artık kalıcı, katlanabilir bir VİDEO EDİTÖRÜ paneli: varsayılan olarak açık gelir, pencerenize göre transkriptin yanına ya da altına yerleşir ve açık/kapalı durumunu hatırlar. Klip getirmek için transkriptten satır seçip tek video düğmesine basın; düzen daha derli toplu (video en büyük, çerçeveli zaman çizelgesi, iki ucunda uzun BAŞ/SON tutamaçları). / The clip editor is now a permanent, collapsible VIDEO EDITOR panel: open by default, docked beside or below the transcript to fit your window, remembering its open/closed state. Select transcript lines and press the single video button to bring a clip in; the layout is tidier (video largest, framed timeline, tall mark-IN/OUT grips).\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-17T07:39:35Z"
+  "released_at": "2026-12-17T21:56:52Z"
 }
