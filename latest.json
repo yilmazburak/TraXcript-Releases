@@ -1,9 +1,9 @@
 {
-  "version": "0.6.4",
+  "version": "0.6.5",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.6.4/TraXcript-Setup-0.6.4.exe",
-  "sha256": "338d87d94086f577d7d3b58abba400afc84bdc057fe6a7e0877415fff3aa588d",
-  "notes": "Hatalar ve dar ekranlarda daha temiz bir editör düzeni. Video editörü açıkken Ayarlar'dan görünümü değiştirmek bazen çekmeceyi kaybediyordu, artık düzeltildi. Alt-üst düzende VİDEO EDİTÖRÜ sekmesi editörün üst kenarına taşındı ve çekmece açılırken içeri doğru hareket ediyor. Dikey ekranlarda export kontrolleri videonun sağına taşındı; böylece önizleme artık tüm genişliğe yayılmıyor. Alt-üst / yan yana görünüm ayarı Ayarlar'da Görünüm bölümüne taşındı. / Fixes and a cleaner editor layout on narrow screens. Switching the stream layout from Settings with the editor open could make the drawer vanish — now fixed. In the stacked layout the VIDEO EDITOR tab moved to the editor's top edge and travels inward as the drawer opens. On portrait screens the export controls now sit in a column to the right of the video, so the preview is no longer stretched full-width. The stacked / side-by-side setting moved into Appearance in Settings.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.6.5/TraXcript-Setup-0.6.5.exe",
+  "sha256": "696da685cf9141346fd978d9586acaded1cc85c998172e533ab3976c87073a68",
+  "notes": "Video editörü ve loglarda küçük netlik düzeltmeleri. Önayar listesine (Twitter 720p / 1080p …) artık 'Çıktı formatı' etiketi eklendi. Dosya adı, Hedef ve Çıktı formatı etiketleri aynı soluk renge getirildi. Terminal / LOGS mesajları uzun cümleler yerine kısa ifadelere indirildi. Tam ekrana geçince sol kenarda kalan ince çizgi kaldırıldı. / Small clarity fixes in the video editor and the logs. The preset dropdown (Twitter 720p / 1080p …) now has an 'Export format' label. The File name, Save to and Export format labels now share one muted colour. Terminal / LOGS messages are trimmed to short, clear phrases. The thin line left down the left edge in fullscreen is gone.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-18T11:37:59Z"
+  "released_at": "2026-12-19T11:11:54Z"
 }
