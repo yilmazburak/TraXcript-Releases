@@ -1,9 +1,9 @@
 {
-  "version": "0.6.5",
+  "version": "0.6.6",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.6.5/TraXcript-Setup-0.6.5.exe",
-  "sha256": "696da685cf9141346fd978d9586acaded1cc85c998172e533ab3976c87073a68",
-  "notes": "Video editörü ve loglarda küçük netlik düzeltmeleri. Önayar listesine (Twitter 720p / 1080p …) artık 'Çıktı formatı' etiketi eklendi. Dosya adı, Hedef ve Çıktı formatı etiketleri aynı soluk renge getirildi. Terminal / LOGS mesajları uzun cümleler yerine kısa ifadelere indirildi. Tam ekrana geçince sol kenarda kalan ince çizgi kaldırıldı. / Small clarity fixes in the video editor and the logs. The preset dropdown (Twitter 720p / 1080p …) now has an 'Export format' label. The File name, Save to and Export format labels now share one muted colour. Terminal / LOGS messages are trimmed to short, clear phrases. The thin line left down the left edge in fullscreen is gone.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.6.6/TraXcript-Setup-0.6.6.exe",
+  "sha256": "68d95bcb4d23f51d06bb6a262ac7a11443dc665fa68b73543ede388e61182e04",
+  "notes": "Export klasörleri artık kutudan çıktığı gibi çalışıyor. SRT ve video export konumları ilk açılışta boş gelmiyor; …\\Videos\\TraXcript\\Subtitles ve …\\Videos\\TraXcript\\Videos olarak geliyor, böylece ilk export klasör yok hatası vermeden çalışıyor. İstersen değiştirebilirsin, seçtiğin konum kalıcı olur. Klasör yoksa program onu otomatik oluşturuyor. / Export folders now just work out of the box. The SRT and video export locations are no longer blank on first run — they default to …\\Videos\\TraXcript\\Subtitles and …\\Videos\\TraXcript\\Videos, so a first export works instead of erroring on a missing folder. You can still change them and your choice persists. Missing folders are created automatically.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-19T11:11:54Z"
+  "released_at": "2026-12-19T18:16:07Z"
 }
