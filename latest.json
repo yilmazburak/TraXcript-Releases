@@ -1,9 +1,9 @@
 {
-  "version": "0.6.9",
+  "version": "0.6.10",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.6.9/TraXcript-Setup-0.6.9.exe",
-  "sha256": "b5fc964c0bf491db439b0a27932d411a86699c32c5731f4a039bb9bde3c4a2cb",
-  "notes": "VİDEO EDİTÖR ve LOGS barları için küçük bir tutarlılık düzeltmesi: alt alta yerleşimde VİDEO EDİTÖR yazısı ve oku artık LOGS barıyla aynı soluk (muted) renkte ve ok, LOGS okuyla tam aynı sütunda hizalı. / A small consistency fix for the VIDEO EDITOR and LOGS bars: in the stacked layout the VIDEO EDITOR label and its arrow now use the same muted colour as the LOGS bar, and the arrow lines up in the exact same column as the LOGS arrow.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.6.10/TraXcript-Setup-0.6.10.exe",
+  "sha256": "8b6c30c4bfa15c50dce8444de770bc621e8fe99c5eed29ca46370f00c3b2392e",
+  "notes": "Sıfırlama butonu için küçük bir tutarlılık düzeltmesi: Klavye Kısayolları sayfasındaki \"Varsayılanlara dön\" butonu artık Ayarlar sayfasındakiyle aynı — tam genişlikte ve uzun, böylece iki sayfa aynı görünüyor. / A small consistency fix for the Reset button: the Keyboard Shortcuts page's \"Reset to defaults\" button is now the same full-width, tall button as the one on the Settings page, so both pages look the same.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-20T16:47:28Z"
+  "released_at": "2026-12-20T17:23:17Z"
 }
