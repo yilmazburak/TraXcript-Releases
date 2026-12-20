@@ -1,9 +1,9 @@
 {
-  "version": "0.6.11",
+  "version": "0.7.0",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.6.11/TraXcript-Setup-0.6.11.exe",
-  "sha256": "1aece9d2113824edd847e3b9b79dd442643edb4915125845a6eb32f2b5e20c12",
-  "notes": "Sıfırlama butonu tutarlılığının tamamlanması: Klavye Kısayolları'ndaki \"Varsayılanlara dön\" butonu artık Ayarlar sayfasındakiyle birebir aynı büyük harfli yazıyı kullanıyor (hâlâ küçük harfliydi), böylece iki buton tamamen aynı. / Finishing the Reset button consistency fix: the Keyboard Shortcuts \"Reset to defaults\" button now uses the exact same uppercase label as the Settings page (it was still in title case), so the two buttons are now fully identical.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.0/TraXcript-Setup-0.7.0.exe",
+  "sha256": "46de03c967ebe8d5139d86e46a8c695906dba1a19dfcaf21989b5fee146af1a2",
+  "notes": "Pop-out bölmeler: Transkript, Video Editörü ve Kayıtlar (Logs) bölmelerinin her biri artık ayrı, taşınabilir ve yeniden boyutlandırılabilir bir pencereye çıkarılıp istenince geri yerleştirilebiliyor (soldaki Rail panelleri olduğu yerde kalır). Pop-out düğmesi Transkript'in alt araç çubuğunda, Kayıtlar başlığında ve yüklü klibin sağ üst köşesinde. / Pop-out panes: the Transcript, Video Editor and Logs panes can each be detached into a separate, movable and resizable window and docked back again (the left rail panels stay put). The pop-out button lives in the Transcript's bottom toolbar, the Logs header, and at a loaded clip's top-right corner.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-20T18:41:46Z"
+  "released_at": "2026-12-20T22:15:53Z"
 }
