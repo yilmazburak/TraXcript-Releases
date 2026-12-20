@@ -1,9 +1,9 @@
 {
-  "version": "0.6.6",
+  "version": "0.6.7",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.6.6/TraXcript-Setup-0.6.6.exe",
-  "sha256": "68d95bcb4d23f51d06bb6a262ac7a11443dc665fa68b73543ede388e61182e04",
-  "notes": "Export klasörleri artık kutudan çıktığı gibi çalışıyor. SRT ve video export konumları ilk açılışta boş gelmiyor; …\\Videos\\TraXcript\\Subtitles ve …\\Videos\\TraXcript\\Videos olarak geliyor, böylece ilk export klasör yok hatası vermeden çalışıyor. İstersen değiştirebilirsin, seçtiğin konum kalıcı olur. Klasör yoksa program onu otomatik oluşturuyor. / Export folders now just work out of the box. The SRT and video export locations are no longer blank on first run — they default to …\\Videos\\TraXcript\\Subtitles and …\\Videos\\TraXcript\\Videos, so a first export works instead of erroring on a missing folder. You can still change them and your choice persists. Missing folders are created automatically.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.6.7/TraXcript-Setup-0.6.7.exe",
+  "sha256": "088f4b25d6e1510e297d92f6c8f74fab8a674fce839cc30badc612c112ae0d58",
+  "notes": "Ayarlar artık değiştirdikçe kaydediliyor: \"Ayarları kaydet\" butonu kaldırıldı, her değişiklik yaptığın anda uygulanıp kalıcı oluyor. Sayısal alanlar yalnızca geçerli bir değeri kaydeder; yazarken kutuyu (örneğin yazı tipi boyutunu) boşaltman boş değeri kaydetmez. Bölümler artık tek karede belirmek yerine yumuşak bir kayma animasyonuyla açılıp kapanıyor. Scroll çubukları yalnızca fare o bölmenin üzerindeyken görünüyor ve göründüğünde içeriği kaydırmıyor. Güncellemeler artık arka planda sessizce değil, görünür bir kurulum penceresinde kuruluyor. / Settings now save as you change them: the \"Save settings\" button is gone and every change applies and persists immediately. Numeric fields only save a valid value, so clearing a box (like the font size) while typing never stores an empty value. Sections open and close with a smooth slide animation instead of appearing in a single frame. Scrollbars appear only while the mouse is over that pane and never shift the content when they show. Updates now install in a visible installer window instead of silently in the background.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-19T18:16:07Z"
+  "released_at": "2026-12-20T11:27:30Z"
 }
