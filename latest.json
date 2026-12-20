@@ -1,9 +1,9 @@
 {
-  "version": "0.6.8",
+  "version": "0.6.9",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.6.8/TraXcript-Setup-0.6.8.exe",
-  "sha256": "3c07f68c6e6048ae0c8b0a57802224755450fe33e02c7d9d20fbc327b7f4d2e0",
-  "notes": "Açılışta logolu bir splash ekranı eklendi: program başlar başlamaz logosu ve sürümüyle görünüyor, böylece (özellikle güncelleme sonrası) başlatıldığını hemen anlıyorsunuz. Yerleşim \"otomatik\" iken pencereyi yatay↔dikey ekran arasında sürükleyip bırakınca editör yan yana ile alt alta arasında otomatik geçiyor; elle seçtiyseniz değişmiyor. LOGS scroll çubuğu gizlendiğinde arkada kalan soluk şerit düzeltildi. LOGS barının tamamı artık tıklanıp açılıp kapanıyor. Alt alta yerleşimde VİDEO EDİTÖR oku LOGS gibi barın en sağında ve aynı boyutta. / Added a startup splash screen with the logo and version, shown the moment the app launches so you get immediate feedback it is starting (especially after an update). With the stream layout on \"auto\", dragging the window between a landscape and a portrait screen now switches the editor between side-by-side and stacked; an explicit choice never changes. Fixed the faint strip the LOGS scrollbar left behind when hidden. The whole LOGS bar is now clickable to collapse/expand. In the stacked layout the VIDEO EDITOR arrow now sits at the far right at the same size as the LOGS chevron.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.6.9/TraXcript-Setup-0.6.9.exe",
+  "sha256": "b5fc964c0bf491db439b0a27932d411a86699c32c5731f4a039bb9bde3c4a2cb",
+  "notes": "VİDEO EDİTÖR ve LOGS barları için küçük bir tutarlılık düzeltmesi: alt alta yerleşimde VİDEO EDİTÖR yazısı ve oku artık LOGS barıyla aynı soluk (muted) renkte ve ok, LOGS okuyla tam aynı sütunda hizalı. / A small consistency fix for the VIDEO EDITOR and LOGS bars: in the stacked layout the VIDEO EDITOR label and its arrow now use the same muted colour as the LOGS bar, and the arrow lines up in the exact same column as the LOGS arrow.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-20T12:08:24Z"
+  "released_at": "2026-12-20T16:47:28Z"
 }
