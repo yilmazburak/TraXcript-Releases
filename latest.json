@@ -1,9 +1,9 @@
 {
-  "version": "0.6.10",
+  "version": "0.6.11",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.6.10/TraXcript-Setup-0.6.10.exe",
-  "sha256": "8b6c30c4bfa15c50dce8444de770bc621e8fe99c5eed29ca46370f00c3b2392e",
-  "notes": "Sıfırlama butonu için küçük bir tutarlılık düzeltmesi: Klavye Kısayolları sayfasındaki \"Varsayılanlara dön\" butonu artık Ayarlar sayfasındakiyle aynı — tam genişlikte ve uzun, böylece iki sayfa aynı görünüyor. / A small consistency fix for the Reset button: the Keyboard Shortcuts page's \"Reset to defaults\" button is now the same full-width, tall button as the one on the Settings page, so both pages look the same.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.6.11/TraXcript-Setup-0.6.11.exe",
+  "sha256": "1aece9d2113824edd847e3b9b79dd442643edb4915125845a6eb32f2b5e20c12",
+  "notes": "Sıfırlama butonu tutarlılığının tamamlanması: Klavye Kısayolları'ndaki \"Varsayılanlara dön\" butonu artık Ayarlar sayfasındakiyle birebir aynı büyük harfli yazıyı kullanıyor (hâlâ küçük harfliydi), böylece iki buton tamamen aynı. / Finishing the Reset button consistency fix: the Keyboard Shortcuts \"Reset to defaults\" button now uses the exact same uppercase label as the Settings page (it was still in title case), so the two buttons are now fully identical.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-20T17:23:17Z"
+  "released_at": "2026-12-20T18:41:46Z"
 }
