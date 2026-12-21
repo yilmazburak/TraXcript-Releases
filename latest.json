@@ -1,9 +1,9 @@
 {
-  "version": "0.7.0",
+  "version": "0.7.1",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.0/TraXcript-Setup-0.7.0.exe",
-  "sha256": "46de03c967ebe8d5139d86e46a8c695906dba1a19dfcaf21989b5fee146af1a2",
-  "notes": "Pop-out bölmeler: Transkript, Video Editörü ve Kayıtlar (Logs) bölmelerinin her biri artık ayrı, taşınabilir ve yeniden boyutlandırılabilir bir pencereye çıkarılıp istenince geri yerleştirilebiliyor (soldaki Rail panelleri olduğu yerde kalır). Pop-out düğmesi Transkript'in alt araç çubuğunda, Kayıtlar başlığında ve yüklü klibin sağ üst köşesinde. / Pop-out panes: the Transcript, Video Editor and Logs panes can each be detached into a separate, movable and resizable window and docked back again (the left rail panels stay put). The pop-out button lives in the Transcript's bottom toolbar, the Logs header, and at a loaded clip's top-right corner.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.1/TraXcript-Setup-0.7.1.exe",
+  "sha256": "cb077043db21d03ceea4ef02de994d61bda337b8ef577223a45529366ac025ce",
+  "notes": "Pop-out bölmelerinin cilası: Bir bölmeyi çıkardığınızda yeri tamamen kaldırılıyor ve kalan bölmeler o alanı dolduruyor. Her pop-out penceresinde artık ikonlu bir 'geri yerleştir' düğmesi var; Video Editörü'nde hiçbir düğme videonun üstüne gelmiyor. Pop-out düğmeleri tıpkı kaydırma çubukları gibi bölmenin üzerine gelince beliriyor. 'Önizleme hazırlanıyor…' bindirmesinin kayma sorunu da giderildi. / Pop-out panes polished: detaching a pane now frees its space entirely so the remaining panes expand to fill it. Each pop-out window has an icon 'dock back' button, and no button ever sits over the video in the Video Editor. Pop-out buttons now reveal on hover over their pane, just like the scrollbars. The drifting 'Preparing preview…' overlay glitch is fixed too.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-20T22:15:53Z"
+  "released_at": "2026-12-21T05:41:57Z"
 }
