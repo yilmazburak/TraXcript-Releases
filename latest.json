@@ -1,9 +1,9 @@
 {
-  "version": "0.7.1",
+  "version": "0.7.2",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.1/TraXcript-Setup-0.7.1.exe",
-  "sha256": "cb077043db21d03ceea4ef02de994d61bda337b8ef577223a45529366ac025ce",
-  "notes": "Pop-out bölmelerinin cilası: Bir bölmeyi çıkardığınızda yeri tamamen kaldırılıyor ve kalan bölmeler o alanı dolduruyor. Her pop-out penceresinde artık ikonlu bir 'geri yerleştir' düğmesi var; Video Editörü'nde hiçbir düğme videonun üstüne gelmiyor. Pop-out düğmeleri tıpkı kaydırma çubukları gibi bölmenin üzerine gelince beliriyor. 'Önizleme hazırlanıyor…' bindirmesinin kayma sorunu da giderildi. / Pop-out panes polished: detaching a pane now frees its space entirely so the remaining panes expand to fill it. Each pop-out window has an icon 'dock back' button, and no button ever sits over the video in the Video Editor. Pop-out buttons now reveal on hover over their pane, just like the scrollbars. The drifting 'Preparing preview…' overlay glitch is fixed too.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.2/TraXcript-Setup-0.7.2.exe",
+  "sha256": "0a86c6ef80889d045927c4fc49f65c7e33d3a6710a22c7eec5afc15acd428b32",
+  "notes": "LOGS ana panele taşındı (çekmecesiz, pop-out'suz; model kartı ile BAŞLAT arasında). Akışın en altına her sekmede görünen ince bir dijital durum barı eklendi: en son log satırını ortalanmış gösterir ve satırın LOGS etiketi rengiyle aynı renkte yanar; her yeni satır kısa bir an parlar. Pop-out hover düğmelerinin kaybolup geri gelmeme sorunu düzeltildi. / Logs moved into the home panel (no drawer, no pop-out; between the model card and START ENGINE). A slim digital status bar now sits at the bottom of the stream on every tab: it shows the most recent log line centred and lights up in the line's own colour (its LOGS tag colour), flaring briefly on each new line. Fixed hover pop-out buttons that could vanish and not come back.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-21T05:41:57Z"
+  "released_at": "2026-12-21T09:46:15Z"
 }
