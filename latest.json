@@ -1,9 +1,9 @@
 {
-  "version": "0.7.7",
+  "version": "0.7.8",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.7/TraXcript-Setup-0.7.7.exe",
-  "sha256": "de1b8c254910ca55016cd83da8a402ebcf537db1e3c9c405cb24bf23c0c95fdf",
-  "notes": "Çekmece tutamakları artık durumunu tek bakışta gösteriyor: açık çekmecenin tutamağı sessiz, içe çekilmiş (daha koyu) bir şerit; kapalı olan daha açık tonlu, yükseltilmiş bir 'buton' ve daha büyük, daha parlak bir ok taşıyor, ayrıca 'Paneli göster / gizle' ipucu çıkıyor — hangisi açık/kapalı ve tıklayınca ne olacağı net. Son açık çekmeceyi kapatma reddedildiğinde UYARI artık sadece durum çubuğunda değil, LOGS geçmişine (ve pop-out log penceresine) de düşüyor. / Drawer handles now show their state at a glance: an open drawer's handle is a quiet, recessed (darker) spine, while a collapsed one is a raised, lighter 'button' with a bigger, brighter chevron, plus a 'Show / Hide panel' tooltip — so which drawer is open or closed and what a click does are obvious. When collapsing the last open drawer is refused, the WARNING now also lands in the LOGS history (and the pop-out log window), not just the status bar.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.8/TraXcript-Setup-0.7.8.exe",
+  "sha256": "8e4ea73be13daad95e1dfbc96b84f692476f90593888b8a75e422e355fd25db1",
+  "notes": "Her iki paneli de ayrı pencereye çıkardığında boşalan merkez artık boş kalmıyor: 'TRANSCRIPT STREAM' barı ortaya kaymıyor, en üstte sabit duruyor; boşalan merkezde sessiz, şık bir ambiyans var — dalga-formu marka işareti, etrafından dışa yayılıp solan eşmerkezli halkalar, yumuşak bir hale, uygulama adı ve silik bir durum sözcüğü (transkripsiyon çalışırken biraz daha dolu nefes alıyor). Sahne bilinçli olarak hiç veri taşımıyor; raydaki dosya listesinde, pop-out pencerelerde veya üst bar istatistiklerinde zaten görünenleri tekrar etmiyor. / Popping both panels out into their own windows no longer leaves an empty centre: the 'TRANSCRIPT STREAM' bar stays pinned to the top instead of drifting to the middle, and the freed-up centre shows a quiet, elegant ambience — the waveform brand mark with soft concentric rings breathing outward, a gentle halo, the app name and a faint status word (it breathes a little fuller while transcription is running). The stage carries no data on purpose, so it never repeats what the rail's file list, the pop-out windows or the top-bar stats already show.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-21T19:53:44Z"
+  "released_at": "2026-12-21T21:38:20Z"
 }
