@@ -1,9 +1,9 @@
 {
-  "version": "0.7.6",
+  "version": "0.7.7",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.6/TraXcript-Setup-0.7.6.exe",
-  "sha256": "e01175703f2cce85849df30067d9ea475ea411333e5db179e71c405a639707c4",
-  "notes": "Durum çubuğu etiketleri artık LOGS panelindeki gibi çerçeveli pill olarak çiziliyor; motor çalışmadan önce çubuk boş durmak yerine silik telif satırı gösteriyor; son açık çekmeceyi kapatmaya çalışınca toast yerine tutamak elastik şekilde çekiştiriyor ve durum çubuğuna WARNING düşüyor. Transkript kaydırma çubuğu artık satırlarla birlikte kaymıyor, sağ kenarda sabit kalıyor; soldaki dosya listesine de aynı hover kaydırma çubuğu geldi; video editör pop-out düğmesi yüklü klip olmasa bile çıkıyor ve çalışıyor. / Status-bar tags are now drawn as outlined pills like the LOGS pane; before the engine starts the bar shows a faint credit line instead of sitting empty; trying to close the last open drawer now tugs the handle elastically and drops a WARNING into the status bar instead of a toast. The transcript scrollbar no longer rides with the rows (it stays pinned to the right edge), the left file list got the same hover scrollbar, and the video-editor pop-out button now appears and works even with no clip loaded.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.7/TraXcript-Setup-0.7.7.exe",
+  "sha256": "de1b8c254910ca55016cd83da8a402ebcf537db1e3c9c405cb24bf23c0c95fdf",
+  "notes": "Çekmece tutamakları artık durumunu tek bakışta gösteriyor: açık çekmecenin tutamağı sessiz, içe çekilmiş (daha koyu) bir şerit; kapalı olan daha açık tonlu, yükseltilmiş bir 'buton' ve daha büyük, daha parlak bir ok taşıyor, ayrıca 'Paneli göster / gizle' ipucu çıkıyor — hangisi açık/kapalı ve tıklayınca ne olacağı net. Son açık çekmeceyi kapatma reddedildiğinde UYARI artık sadece durum çubuğunda değil, LOGS geçmişine (ve pop-out log penceresine) de düşüyor. / Drawer handles now show their state at a glance: an open drawer's handle is a quiet, recessed (darker) spine, while a collapsed one is a raised, lighter 'button' with a bigger, brighter chevron, plus a 'Show / Hide panel' tooltip — so which drawer is open or closed and what a click does are obvious. When collapsing the last open drawer is refused, the WARNING now also lands in the LOGS history (and the pop-out log window), not just the status bar.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-21T18:44:00Z"
+  "released_at": "2026-12-21T19:53:44Z"
 }
