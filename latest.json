@@ -1,9 +1,9 @@
 {
-  "version": "0.7.3",
+  "version": "0.7.4",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.3/TraXcript-Setup-0.7.3.exe",
-  "sha256": "85033e910613d542ce36ed7cd7cf8ce2176433b4645bad103777e127597030a1",
-  "notes": "Ana panel artık canlı bir dosya tarayıcısı: izlenen klasöre düşen her klip, durum halkasıyla listelenir — kaydediliyorsa kırmızı REC, işlenirken dilim dilim dolan turuncu pasta, bitince yeşil OK. Tam LOGS görünümü artık alttaki durum barına tıklayınca ayrı pencerede açılır; ince tek satırlık bar her zaman altta kalır. Transkriptin kendi katlanabilir çekmecesi eklendi (editöre bakan iç kenarda tutamak) ve kaydırma çubuğu artık boş şerit ayırmıyor; içeriğin üzerinde yüzüp yalnızca fareyle gelince beliriyor. / The home panel is now a live file browser: every clip that lands in the watched folder is listed with a status ring — red REC while recording, an orange pie that fills slice-by-slice while transcribing, green OK when done. The full LOGS view now opens in its own window when you click the bottom status bar; the slim one-line bar stays pinned at the bottom. The transcript gains its own collapsible drawer (handle on the inner edge facing the editor), and its scrollbar no longer reserves an empty gutter — it floats over the content and appears only on hover.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.4/TraXcript-Setup-0.7.4.exe",
+  "sha256": "ae363fb95992a26a0f776b9697db8685115e701a613ae9692c89f602571bbef2",
+  "notes": "LOGS penceresi artık sadece loglar: üst üste üç başlık şeridi yerine yalnızca işletim sisteminin pencere başlık çubuğu kalıyor, log satırları doğrudan altında. Pencerenin kendi başlığı (ve geri-yerleştir düğmesi) ile panelin kendi LOGS başlığı kaldırıldı; çarpıdan kapatınca zaten geri yerleşiyor. Durum barında pop-out simgesi yok — barın herhangi bir yerine tıklayınca loglar açılıyor; pencere zaten açıksa ikinci bir tane açmak yerine açık olanı öne getiriyor. / The pop-out logs window is now just the logs: instead of three stacked header strips it keeps only the OS window title bar, with the log lines directly beneath. The window's own header (and its dock-back button) and the pane's own LOGS title bar are gone — the OS close button already docks it back. The status bar has no pop-out glyph — clicking anywhere on it opens the logs; if the window is already open, the click brings it to the front instead of opening a second one.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-21T15:57:13Z"
+  "released_at": "2026-12-21T16:33:07Z"
 }
