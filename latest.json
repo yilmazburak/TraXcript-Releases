@@ -1,9 +1,9 @@
 {
-  "version": "0.7.4",
+  "version": "0.7.5",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.4/TraXcript-Setup-0.7.4.exe",
-  "sha256": "ae363fb95992a26a0f776b9697db8685115e701a613ae9692c89f602571bbef2",
-  "notes": "LOGS penceresi artık sadece loglar: üst üste üç başlık şeridi yerine yalnızca işletim sisteminin pencere başlık çubuğu kalıyor, log satırları doğrudan altında. Pencerenin kendi başlığı (ve geri-yerleştir düğmesi) ile panelin kendi LOGS başlığı kaldırıldı; çarpıdan kapatınca zaten geri yerleşiyor. Durum barında pop-out simgesi yok — barın herhangi bir yerine tıklayınca loglar açılıyor; pencere zaten açıksa ikinci bir tane açmak yerine açık olanı öne getiriyor. / The pop-out logs window is now just the logs: instead of three stacked header strips it keeps only the OS window title bar, with the log lines directly beneath. The window's own header (and its dock-back button) and the pane's own LOGS title bar are gone — the OS close button already docks it back. The status bar has no pop-out glyph — clicking anywhere on it opens the logs; if the window is already open, the click brings it to the front instead of opening a second one.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.5/TraXcript-Setup-0.7.5.exe",
+  "sha256": "5d22d02f9f3766dde6e8a3b906dbbfee6c9b086f49d9501298bb540dc4f6ca77",
+  "notes": "Çekmece tutamakları düzeltildi. Pop-out düğmesi artık yalnızca imlecin gerçekten üzerinde olduğu çekmecede yanıyor; iki tutamak aynı anda yanmıyor. Ayrıca iki çekmece asla aynı anda kapatılamıyor: en az biri ana pencerede açık kalıyor (son açığı kapatmak reddediliyor), biri ayrı pencereye pop-out olduğunda diğeri açık tutuluyor ve gerekirse otomatik açılıyor — böylece ekran asla boşa düşmüyor. İkisi birden pop-out olabilir. / Drawer handles fixed. The pop-out button now lights up only on the drawer the cursor is actually over; the two handles no longer light up at once. The two drawers can also never both be closed: at least one stays open in the main window (collapsing the last one is refused), and while one is popped out into its own window the other is kept open and re-opened if needed — so the window never goes blank. Both may still be popped out.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-21T16:33:07Z"
+  "released_at": "2026-12-21T17:36:57Z"
 }
