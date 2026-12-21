@@ -1,9 +1,9 @@
 {
-  "version": "0.7.5",
+  "version": "0.7.6",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.5/TraXcript-Setup-0.7.5.exe",
-  "sha256": "5d22d02f9f3766dde6e8a3b906dbbfee6c9b086f49d9501298bb540dc4f6ca77",
-  "notes": "Çekmece tutamakları düzeltildi. Pop-out düğmesi artık yalnızca imlecin gerçekten üzerinde olduğu çekmecede yanıyor; iki tutamak aynı anda yanmıyor. Ayrıca iki çekmece asla aynı anda kapatılamıyor: en az biri ana pencerede açık kalıyor (son açığı kapatmak reddediliyor), biri ayrı pencereye pop-out olduğunda diğeri açık tutuluyor ve gerekirse otomatik açılıyor — böylece ekran asla boşa düşmüyor. İkisi birden pop-out olabilir. / Drawer handles fixed. The pop-out button now lights up only on the drawer the cursor is actually over; the two handles no longer light up at once. The two drawers can also never both be closed: at least one stays open in the main window (collapsing the last one is refused), and while one is popped out into its own window the other is kept open and re-opened if needed — so the window never goes blank. Both may still be popped out.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.6/TraXcript-Setup-0.7.6.exe",
+  "sha256": "e01175703f2cce85849df30067d9ea475ea411333e5db179e71c405a639707c4",
+  "notes": "Durum çubuğu etiketleri artık LOGS panelindeki gibi çerçeveli pill olarak çiziliyor; motor çalışmadan önce çubuk boş durmak yerine silik telif satırı gösteriyor; son açık çekmeceyi kapatmaya çalışınca toast yerine tutamak elastik şekilde çekiştiriyor ve durum çubuğuna WARNING düşüyor. Transkript kaydırma çubuğu artık satırlarla birlikte kaymıyor, sağ kenarda sabit kalıyor; soldaki dosya listesine de aynı hover kaydırma çubuğu geldi; video editör pop-out düğmesi yüklü klip olmasa bile çıkıyor ve çalışıyor. / Status-bar tags are now drawn as outlined pills like the LOGS pane; before the engine starts the bar shows a faint credit line instead of sitting empty; trying to close the last open drawer now tugs the handle elastically and drops a WARNING into the status bar instead of a toast. The transcript scrollbar no longer rides with the rows (it stays pinned to the right edge), the left file list got the same hover scrollbar, and the video-editor pop-out button now appears and works even with no clip loaded.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-21T17:36:57Z"
+  "released_at": "2026-12-21T18:44:00Z"
 }
