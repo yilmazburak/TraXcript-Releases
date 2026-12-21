@@ -1,9 +1,9 @@
 {
-  "version": "0.7.2",
+  "version": "0.7.3",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.2/TraXcript-Setup-0.7.2.exe",
-  "sha256": "0a86c6ef80889d045927c4fc49f65c7e33d3a6710a22c7eec5afc15acd428b32",
-  "notes": "LOGS ana panele taşındı (çekmecesiz, pop-out'suz; model kartı ile BAŞLAT arasında). Akışın en altına her sekmede görünen ince bir dijital durum barı eklendi: en son log satırını ortalanmış gösterir ve satırın LOGS etiketi rengiyle aynı renkte yanar; her yeni satır kısa bir an parlar. Pop-out hover düğmelerinin kaybolup geri gelmeme sorunu düzeltildi. / Logs moved into the home panel (no drawer, no pop-out; between the model card and START ENGINE). A slim digital status bar now sits at the bottom of the stream on every tab: it shows the most recent log line centred and lights up in the line's own colour (its LOGS tag colour), flaring briefly on each new line. Fixed hover pop-out buttons that could vanish and not come back.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.3/TraXcript-Setup-0.7.3.exe",
+  "sha256": "85033e910613d542ce36ed7cd7cf8ce2176433b4645bad103777e127597030a1",
+  "notes": "Ana panel artık canlı bir dosya tarayıcısı: izlenen klasöre düşen her klip, durum halkasıyla listelenir — kaydediliyorsa kırmızı REC, işlenirken dilim dilim dolan turuncu pasta, bitince yeşil OK. Tam LOGS görünümü artık alttaki durum barına tıklayınca ayrı pencerede açılır; ince tek satırlık bar her zaman altta kalır. Transkriptin kendi katlanabilir çekmecesi eklendi (editöre bakan iç kenarda tutamak) ve kaydırma çubuğu artık boş şerit ayırmıyor; içeriğin üzerinde yüzüp yalnızca fareyle gelince beliriyor. / The home panel is now a live file browser: every clip that lands in the watched folder is listed with a status ring — red REC while recording, an orange pie that fills slice-by-slice while transcribing, green OK when done. The full LOGS view now opens in its own window when you click the bottom status bar; the slim one-line bar stays pinned at the bottom. The transcript gains its own collapsible drawer (handle on the inner edge facing the editor), and its scrollbar no longer reserves an empty gutter — it floats over the content and appears only on hover.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-21T09:46:15Z"
+  "released_at": "2026-12-21T15:57:13Z"
 }
