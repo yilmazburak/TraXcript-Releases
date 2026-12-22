@@ -1,9 +1,9 @@
 {
-  "version": "0.7.9",
+  "version": "0.7.10",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.9/TraXcript-Setup-0.7.9.exe",
-  "sha256": "4772a1c472b15f1b0dd186d2929b6d70c5029cb2e421f7b482e078ce26775f9c",
-  "notes": "Bir klip işlenirken yarıda kesildiğinde (motor durdurulunca ya da uygulama kapanınca) artık baştan başlamak yerine kaldığı yerden devam ediyor: o ana kadarki ilerleme bir 'partial' bayrağıyla saklanıyor ve sonraki çalıştırmada klip kaldığı yerden sürüyor; ne baştan işleniyor ne de yarım SRT tamamlanmış sanılıp atlanıyor. Devam ederken durma noktasından birkaç saniye öncesi yeniden işleniyor, böylece o an bölünen kelime/cümle kaybolmuyor — ne kadar geriden başlayacağı yeni bir ayar (Ayarlar → İzleme → Kaldığı yerden geri sarma; varsayılan 5 sn, 0 tam durma noktası). / Interrupting a clip mid-transcription (engine stopped or app closed) now resumes from where it left off instead of starting over: the progress so far is kept with a 'partial' flag and the next run picks the clip up where it stopped — it is neither redone from scratch nor skipped as a finished SRT. Resuming re-transcribes a few seconds before the stop point so the cut word/sentence isn't lost — how far back is a new setting (Settings → Watching → Resume rewind; default 5 s, 0 = exactly at the stop point).\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.10/TraXcript-Setup-0.7.10.exe",
+  "sha256": "2ab9feaee2f4f938dd8f3e79d4d8fd7793415e0f4e15b664e44f14c0db012643",
+  "notes": "FILES kutusundaki boş-durum yazısı açılışta kırpılıyordu: 'Klipler bekleniyor… / İzlenen klasöre düşen dosyalar burada görünür.' yazısı sadece 'Klipler bekleniyor' olarak görünüyordu çünkü etiket açılıştaki küçük boyutta kalıyordu. Artık kutuyu dolduruyor ve tam okunuyor. / The empty-state text in the FILES box was clipped at startup: 'Waiting for clips… / Files that land in the watched folder appear here.' showed up cut off to just 'Waiting for', because its label kept a tiny start-up size. It now fills the box and reads in full.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-22T06:26:51Z"
+  "released_at": "2026-12-22T08:10:36Z"
 }
