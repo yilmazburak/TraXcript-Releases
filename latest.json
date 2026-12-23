@@ -1,9 +1,9 @@
 {
-  "version": "0.7.10",
+  "version": "0.7.11",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.10/TraXcript-Setup-0.7.10.exe",
-  "sha256": "2ab9feaee2f4f938dd8f3e79d4d8fd7793415e0f4e15b664e44f14c0db012643",
-  "notes": "FILES kutusundaki boş-durum yazısı açılışta kırpılıyordu: 'Klipler bekleniyor… / İzlenen klasöre düşen dosyalar burada görünür.' yazısı sadece 'Klipler bekleniyor' olarak görünüyordu çünkü etiket açılıştaki küçük boyutta kalıyordu. Artık kutuyu dolduruyor ve tam okunuyor. / The empty-state text in the FILES box was clipped at startup: 'Waiting for clips… / Files that land in the watched folder appear here.' showed up cut off to just 'Waiting for', because its label kept a tiny start-up size. It now fills the box and reads in full.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.11/TraXcript-Setup-0.7.11.exe",
+  "sha256": "aabf2b48ced4c1737b8a9a32a4aecad3f01f07cf193e69bd01630cfa136956b4",
+  "notes": "Güncelleme artık tamamen sessiz kuruluyor: sade beyaz Windows kurulum penceresi tamamen kalktı. İndirmenin hemen ardından uygulama kendi markalı splash'ini gösteriyor (logo, sürüm, ortada 'Güncelleme kuruluyor…' yazısı ve ince bir ilerleme çizgisi); böylece indirme → kurulum → yeni açılış kesintisiz oluyor. Not: güncelleyici uygulamanın içinde olduğu için yeni sessiz deneyim bu sürümden sonraki güncellemelerde devreye girer. / Updates now install fully silently: the plain white Windows installer window is gone entirely. Right after the download the app shows its own branded splash (logo, version, a centered 'Installing update…' status and a thin progress line), so it stays seamless from download → install → the freshly launched app. Note: because the updater lives inside the app, the new silent experience takes effect on updates from this version onward.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-22T08:10:36Z"
+  "released_at": "2026-12-23T10:20:16Z"
 }
