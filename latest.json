@@ -1,9 +1,9 @@
 {
-  "version": "0.7.14",
+  "version": "0.7.15",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.14/TraXcript-Setup-0.7.14.exe",
-  "sha256": "adf4988274c129a4a766bf1ec2490af3b5ff17b69a75ad5269a6216eb8239a1f",
-  "notes": "Transkript ve video editörünün artık bir minimum boyutu var. Ayıraç, transkripti alt araç çubuğu birbirine girecek kadar (saniyeler butonların arkasına kayacak, export kontrolleri çakışacak) ya da editör kontrollerini ezecek kadar daraltamıyor — veri kaybı başlamadan duruyor. Bir panel bu minimuma ulaşınca pop-out butonu kısa bir pulse ile yanıp sönerek ayrı pencereye çıkarmayı öneriyor. Ayrıca 'N satır · M:SS' seçim özeti artık search box'a yaslanmak yerine araç çubuğunun tam ortasında duruyor. / The transcript and video editor now have a minimum size. The divider can no longer shrink the transcript until its bottom toolbar overlaps (timecodes behind the buttons, export controls colliding) or crush the editor's controls — it stops before any data is lost. When a pane reaches that minimum, its pop-out button pulses to suggest popping it into its own window. Also, the 'N lines · M:SS' selection summary is now centered in the toolbar row instead of hugging the search box.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.15/TraXcript-Setup-0.7.15.exe",
+  "sha256": "557989daf1394b5272e9b16dcdf6b1c1fea24aae62947ebb871b5699fc63db0e",
+  "notes": "Transkript ve editör artık içerik bozulana kadar daraltılamıyor: limitler dock'ların üzerinde, saniyeler buton arkasına gitmiyor, export satırı kesilmiyor. Panel limite gelince pop-out butonu tema renginde (koyu mavi / açık mavi) bir kez yanıp sönüyor. En önemlisi: güncelleme splash'ı artık kurulum boyunca ekranda kalıyor — kurulum programının içinde çalıştığı için uygulama kapalıyken bile gerçek ilerleme çubuğu ve durum yazısını gösteriyor. / The transcript and editor can no longer be dragged until their content breaks (floors now live on the docks), the pop-out button gives one themed accent-colour pulse when a pane hits its floor, and — most importantly — the update splash now stays on screen through the whole install, drawn by the installer itself with a real progress bar and status.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-24T05:22:26Z"
+  "released_at": "2026-12-24T08:30:26Z"
 }
