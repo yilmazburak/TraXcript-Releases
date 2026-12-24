@@ -1,9 +1,9 @@
 {
-  "version": "0.7.16",
+  "version": "0.7.17",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.16/TraXcript-Setup-0.7.16.exe",
-  "sha256": "fa841230f93f6d5680359546e1fb40ba7eda8431a1f372f75b704bfcaed24da1",
-  "notes": "v0.7.15 kurulumundaki 'Resource TSetupForm not found' çökmesi düzeltildi; markalı güncelleme splash'ı artık kurulum sırasında doğru görünüyor (ilerleme çubuğu + durum yazısı). Ayrıca 0.7.15'in getirdikleri: transkript ve editör içerik bozulana kadar daraltılamıyor, panel limite gelince pop-out butonu tema renginde bir kez pulse yapıyor. / Fixes the v0.7.15 installer crash ('Resource TSetupForm not found'); the branded update splash now shows correctly during install (progress bar + status). Also from 0.7.15: the transcript/editor can no longer be dragged until content breaks, and the pop-out button gives one themed pulse when a pane hits its floor.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.17/TraXcript-Setup-0.7.17.exe",
+  "sha256": "8c11071cb40fa7fcc2797262d6d49dc89709e9ffbd5d358cf403ba43115b7a5e",
+  "notes": "Güncelleme splash'ı artık uygulamanın kendi açılış splash'ıyla aynı: aynı boyut, waveform logo, isim/versiyon yazısı, renkler ve yuvarlak köşeler — kurulum boyunca kesintisiz tek ekran. Ayrıca transkriptin arama kutusu ve ileri/geri butonları üstte ince bir bara taşındı (alt barla aynı kalınlıkta); alt barda export butonları ve ortada 'N satır · M:SS' seçim özeti kaldı. / The update splash now matches the app's own startup splash (same size, waveform logo, name/version text, colours and rounded corners). The transcript search box and its match-nav buttons moved to a thin top bar (same thickness as the bottom bar); the bottom bar keeps the export buttons and the centered selection summary.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-24T09:02:34Z"
+  "released_at": "2026-12-24T09:49:27Z"
 }
