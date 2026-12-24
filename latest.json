@@ -1,9 +1,9 @@
 {
-  "version": "0.7.19",
+  "version": "0.7.20",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.19/TraXcript-Setup-0.7.19.exe",
-  "sha256": "987f7a8aa13515193973a2023fa61b9915cf6c987bcb2a74d9e43186d0307e42",
-  "notes": "Arama yazımı artık akıcı: tarama her tuş vuruşunda değil, yazmayı bıraktıktan kısa süre sonra çalışıyor (debounce), böylece büyük transkriptlerde kutu kilitlenmiş gibi hissettirmiyor. Eşleşme sayacı sabit genişlikte iki satırlı bir kutu oldu — üstte o anki eşleşme, altta toplam, aralarında ince çizgi; sayılar büyüdükçe font küçülüyor, böylece arama kutusu genişleyip daralmıyor. Arama kutusu ~50px genişledi. Kurulum splash'ındaki logo titremesi için pencere OS seviyesinde çift tamponlandı. / Debounced search typing, a fixed-width two-line match counter (current over total) so the box no longer resizes, a ~50px wider search box, and an OS-level double-buffer fix for the installer splash logo flicker.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.20/TraXcript-Setup-0.7.20.exe",
+  "sha256": "a3aa5ae0f028f59d1a9e4f9e7ec74930540b59409a57d00533be06770e08293a",
+  "notes": "Arama artık arka plan thread'inde çalışıyor (önbellekli index + hızlı eşleştirici): transkript ne kadar büyük olursa olsun yazarken kutu kilitlenmiyor; sonuç bir tık geç gelebilir ama takılma yok. Güncellemeyi başlatınca tüm pencereler gizlenip uygulama hemen kapanıyor (kurulumun arkasında açık kalmıyor). Hem geçiş splash'ı hem kurulum splash'ı artık uygulamanın bulunduğu ekranda açılıyor. Search box sol/sağ bölmeleri aynı genişlikte. Splash logo titremesi için pencere child'larını kırpıyor (WS_CLIPCHILDREN). / Search now runs off the UI thread so typing never blocks; the app closes immediately when an update starts; both splashes follow the active screen; symmetric search box compartments; another splash-flicker fix.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-24T10:42:08Z"
+  "released_at": "2026-12-24T11:07:24Z"
 }
