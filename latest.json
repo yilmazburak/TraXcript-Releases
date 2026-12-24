@@ -1,9 +1,9 @@
 {
-  "version": "0.7.21",
+  "version": "0.7.22",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.21/TraXcript-Setup-0.7.21.exe",
-  "sha256": "98d930ae33f45d51fd9b6ec346fd86ee125374fabadd49db7cddae113b4dd1f4",
-  "notes": "Kurulum splash'ındaki logo titremesi gerçekten düzeltildi: ilerleme callback'i her adımda tüm formu (logo dahil) yeniden çiziyordu; artık yalnızca ilerleme çubuğu yeniden çiziliyor, logo sabit kalıyor. Ayrıca açılış splash'ı, güncelleme geçiş splash'ı ve kurulum splash'ı artık uygulamanın en son bulunduğu ekranda açılıyor (pencere hangi monitördeyse kapanışta kaydediliyor). / Really fixed the installer splash logo flicker (the progress callback was redrawing the whole form every tick; now only the bar repaints), and every splash now opens on the screen the app was last on.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.22/TraXcript-Setup-0.7.22.exe",
+  "sha256": "5622ce2f12c9f3e19cdb982d37f24012425ffb210e2aae6ebe6c24677393bf8d",
+  "notes": "Dışarı çıkarılan pencereler (transkript, düzenleyici, kayıtlar) kapanıştaki durumuyla (konum, boyut, tam ekran/büyütülmüş) hatırlanıp bir sonraki açılışta aynı şekilde geri açılıyor. Ayrıca program ve dışarı çıkarılan pencereler artık, en son kullanıldıkları monitör çıkarılmış olsa bile ekran dışında açılmıyor; bağlı bir ekrana geri çekiliyor. / Popped-out windows now reopen with their saved position, size and maximized/fullscreen state, and the app (and its pop-out windows) no longer open off-screen when the monitor they were last on has been unplugged.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-24T12:07:26Z"
+  "released_at": "2026-12-24T14:00:56Z"
 }
