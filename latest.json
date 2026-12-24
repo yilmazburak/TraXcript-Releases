@@ -1,9 +1,9 @@
 {
-  "version": "0.7.18",
+  "version": "0.7.19",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.18/TraXcript-Setup-0.7.18.exe",
-  "sha256": "e707e387689e20cf0f4bf7dc4810a01cd882f03d9a034c52483a7e89a20acae4",
-  "notes": "Transkript arama kutusu yeniden tasarlandı: sola dayalı, solda gömülü büyüteç, sağında sadece arama yaparken görünen eşleşme sayacı ('3/5') — ikisi de kutunun yuvarlak çerçevesinin içinde, placeholder artık 'Ara…'. İleri/geri okları kutunun sağında ve alttaki video/SRT export butonlarıyla aynı boyut/stil. Ayrıca kurulum sırasındaki güncelleme splash'ındaki logo titremesi giderildi. / Redesigned transcript search box (left-aligned, inset magnifier, right-side match count shown only while searching, 'Search…' placeholder), prev/next arrows matched to the export buttons, and fixed the installer update-splash logo flicker.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.19/TraXcript-Setup-0.7.19.exe",
+  "sha256": "987f7a8aa13515193973a2023fa61b9915cf6c987bcb2a74d9e43186d0307e42",
+  "notes": "Arama yazımı artık akıcı: tarama her tuş vuruşunda değil, yazmayı bıraktıktan kısa süre sonra çalışıyor (debounce), böylece büyük transkriptlerde kutu kilitlenmiş gibi hissettirmiyor. Eşleşme sayacı sabit genişlikte iki satırlı bir kutu oldu — üstte o anki eşleşme, altta toplam, aralarında ince çizgi; sayılar büyüdükçe font küçülüyor, böylece arama kutusu genişleyip daralmıyor. Arama kutusu ~50px genişledi. Kurulum splash'ındaki logo titremesi için pencere OS seviyesinde çift tamponlandı. / Debounced search typing, a fixed-width two-line match counter (current over total) so the box no longer resizes, a ~50px wider search box, and an OS-level double-buffer fix for the installer splash logo flicker.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-24T10:08:43Z"
+  "released_at": "2026-12-24T10:42:08Z"
 }
