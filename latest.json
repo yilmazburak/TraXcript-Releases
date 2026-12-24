@@ -1,9 +1,9 @@
 {
-  "version": "0.7.17",
+  "version": "0.7.18",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.17/TraXcript-Setup-0.7.17.exe",
-  "sha256": "8c11071cb40fa7fcc2797262d6d49dc89709e9ffbd5d358cf403ba43115b7a5e",
-  "notes": "Güncelleme splash'ı artık uygulamanın kendi açılış splash'ıyla aynı: aynı boyut, waveform logo, isim/versiyon yazısı, renkler ve yuvarlak köşeler — kurulum boyunca kesintisiz tek ekran. Ayrıca transkriptin arama kutusu ve ileri/geri butonları üstte ince bir bara taşındı (alt barla aynı kalınlıkta); alt barda export butonları ve ortada 'N satır · M:SS' seçim özeti kaldı. / The update splash now matches the app's own startup splash (same size, waveform logo, name/version text, colours and rounded corners). The transcript search box and its match-nav buttons moved to a thin top bar (same thickness as the bottom bar); the bottom bar keeps the export buttons and the centered selection summary.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.18/TraXcript-Setup-0.7.18.exe",
+  "sha256": "e707e387689e20cf0f4bf7dc4810a01cd882f03d9a034c52483a7e89a20acae4",
+  "notes": "Transkript arama kutusu yeniden tasarlandı: sola dayalı, solda gömülü büyüteç, sağında sadece arama yaparken görünen eşleşme sayacı ('3/5') — ikisi de kutunun yuvarlak çerçevesinin içinde, placeholder artık 'Ara…'. İleri/geri okları kutunun sağında ve alttaki video/SRT export butonlarıyla aynı boyut/stil. Ayrıca kurulum sırasındaki güncelleme splash'ındaki logo titremesi giderildi. / Redesigned transcript search box (left-aligned, inset magnifier, right-side match count shown only while searching, 'Search…' placeholder), prev/next arrows matched to the export buttons, and fixed the installer update-splash logo flicker.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-24T09:49:27Z"
+  "released_at": "2026-12-24T10:08:43Z"
 }
