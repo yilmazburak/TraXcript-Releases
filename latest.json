@@ -1,9 +1,9 @@
 {
-  "version": "0.7.22",
+  "version": "0.7.23",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.22/TraXcript-Setup-0.7.22.exe",
-  "sha256": "5622ce2f12c9f3e19cdb982d37f24012425ffb210e2aae6ebe6c24677393bf8d",
-  "notes": "Dışarı çıkarılan pencereler (transkript, düzenleyici, kayıtlar) kapanıştaki durumuyla (konum, boyut, tam ekran/büyütülmüş) hatırlanıp bir sonraki açılışta aynı şekilde geri açılıyor. Ayrıca program ve dışarı çıkarılan pencereler artık, en son kullanıldıkları monitör çıkarılmış olsa bile ekran dışında açılmıyor; bağlı bir ekrana geri çekiliyor. / Popped-out windows now reopen with their saved position, size and maximized/fullscreen state, and the app (and its pop-out windows) no longer open off-screen when the monitor they were last on has been unplugged.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.23/TraXcript-Setup-0.7.23.exe",
+  "sha256": "47d1740449bbf2e3809fcc097544ecda21122e9d72da11347a5e1213241c6439",
+  "notes": "\"Güncelleme kuruluyor\" splash'ı artık yanlış monitörde değil, en son kullanılan ekranda açılıyor. Pencerenin bulunduğu ekran artık anlık olarak (açılışta ve başka monitöre taşındığında) kaydediliyor; önceden yalnızca pencere elle kapatıldığında kaydediliyordu ve zorunlu güncellemeler uygulamayı anında kapattığı için bu bilgi eskiyip splash birincil monitöre düşüyordu. / The \"Installing update\" splash now opens on the screen you were last using instead of the primary monitor: the window's screen is remembered live (on show and on monitor change), not only on manual close, which updates skipped.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-24T14:00:56Z"
+  "released_at": "2026-12-24T15:12:57Z"
 }
