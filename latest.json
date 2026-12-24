@@ -1,9 +1,9 @@
 {
-  "version": "0.7.12",
+  "version": "0.7.13",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.12/TraXcript-Setup-0.7.12.exe",
-  "sha256": "1169c52ee74dd20b8d9eaea882ce3cf41ec9b75e47d11161823830de400d6a3a",
-  "notes": "Canlı transkript artık üst ve alt kenarlarında arka plana doğru yumuşakça eriyor; satırlar yukarı/aşağı kayarken yok oluyormuş gibi görünüyor — daha şık, daha modern bir his. Bir kenara ulaşıldığında o kenardaki efekt kaybolur; böylece en üstteyken ilk satır ve (canlı akarken) en alttaki en yeni satır her zaman tam net kalır, hiç gizlenmez. Ayrıca transkript artık satır satır zıplamak yerine piksel piksel pürüzsüz kayıyor. / The live transcript now gently dissolves into the background at its top and bottom edges, so lines fade out as they scroll off — a sleeker, more modern look. The fade at an edge eases off once you reach it, so the very first line (at the top) and the newest line (at the bottom, while live) stay fully crisp and are never hidden. Scrolling is now pixel-smooth too.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.13/TraXcript-Setup-0.7.13.exe",
+  "sha256": "7c9d79fd0a4fac57b1681eeda3a227ccab4996e33b5ee2bdfea67f8abab8c745",
+  "notes": "Transkriptteki üst/alt yumuşak efekt artık panelin kenarlarına sabit; yazıyla birlikte kaymıyor. Sadece satırlar altından akıyor; böylece efekt, listenin ortasına kayan bir şey değil, sabit bir maske gibi görünüyor. / The soft top/bottom transcript fade is now anchored to the panel edges and no longer scrolls along with the text. Only the lines move beneath it, so the fade reads as a steady mask instead of drifting into the middle of the list.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-24T00:51:46Z"
+  "released_at": "2026-12-24T04:34:10Z"
 }
