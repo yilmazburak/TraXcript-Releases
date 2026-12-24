@@ -1,9 +1,9 @@
 {
-  "version": "0.7.11",
+  "version": "0.7.12",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.11/TraXcript-Setup-0.7.11.exe",
-  "sha256": "aabf2b48ced4c1737b8a9a32a4aecad3f01f07cf193e69bd01630cfa136956b4",
-  "notes": "Güncelleme artık tamamen sessiz kuruluyor: sade beyaz Windows kurulum penceresi tamamen kalktı. İndirmenin hemen ardından uygulama kendi markalı splash'ini gösteriyor (logo, sürüm, ortada 'Güncelleme kuruluyor…' yazısı ve ince bir ilerleme çizgisi); böylece indirme → kurulum → yeni açılış kesintisiz oluyor. Not: güncelleyici uygulamanın içinde olduğu için yeni sessiz deneyim bu sürümden sonraki güncellemelerde devreye girer. / Updates now install fully silently: the plain white Windows installer window is gone entirely. Right after the download the app shows its own branded splash (logo, version, a centered 'Installing update…' status and a thin progress line), so it stays seamless from download → install → the freshly launched app. Note: because the updater lives inside the app, the new silent experience takes effect on updates from this version onward.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.12/TraXcript-Setup-0.7.12.exe",
+  "sha256": "1169c52ee74dd20b8d9eaea882ce3cf41ec9b75e47d11161823830de400d6a3a",
+  "notes": "Canlı transkript artık üst ve alt kenarlarında arka plana doğru yumuşakça eriyor; satırlar yukarı/aşağı kayarken yok oluyormuş gibi görünüyor — daha şık, daha modern bir his. Bir kenara ulaşıldığında o kenardaki efekt kaybolur; böylece en üstteyken ilk satır ve (canlı akarken) en alttaki en yeni satır her zaman tam net kalır, hiç gizlenmez. Ayrıca transkript artık satır satır zıplamak yerine piksel piksel pürüzsüz kayıyor. / The live transcript now gently dissolves into the background at its top and bottom edges, so lines fade out as they scroll off — a sleeker, more modern look. The fade at an edge eases off once you reach it, so the very first line (at the top) and the newest line (at the bottom, while live) stay fully crisp and are never hidden. Scrolling is now pixel-smooth too.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-23T10:20:16Z"
+  "released_at": "2026-12-24T00:51:46Z"
 }
