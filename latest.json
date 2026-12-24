@@ -1,9 +1,9 @@
 {
-  "version": "0.7.13",
+  "version": "0.7.14",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.13/TraXcript-Setup-0.7.13.exe",
-  "sha256": "7c9d79fd0a4fac57b1681eeda3a227ccab4996e33b5ee2bdfea67f8abab8c745",
-  "notes": "Transkriptteki üst/alt yumuşak efekt artık panelin kenarlarına sabit; yazıyla birlikte kaymıyor. Sadece satırlar altından akıyor; böylece efekt, listenin ortasına kayan bir şey değil, sabit bir maske gibi görünüyor. / The soft top/bottom transcript fade is now anchored to the panel edges and no longer scrolls along with the text. Only the lines move beneath it, so the fade reads as a steady mask instead of drifting into the middle of the list.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.14/TraXcript-Setup-0.7.14.exe",
+  "sha256": "adf4988274c129a4a766bf1ec2490af3b5ff17b69a75ad5269a6216eb8239a1f",
+  "notes": "Transkript ve video editörünün artık bir minimum boyutu var. Ayıraç, transkripti alt araç çubuğu birbirine girecek kadar (saniyeler butonların arkasına kayacak, export kontrolleri çakışacak) ya da editör kontrollerini ezecek kadar daraltamıyor — veri kaybı başlamadan duruyor. Bir panel bu minimuma ulaşınca pop-out butonu kısa bir pulse ile yanıp sönerek ayrı pencereye çıkarmayı öneriyor. Ayrıca 'N satır · M:SS' seçim özeti artık search box'a yaslanmak yerine araç çubuğunun tam ortasında duruyor. / The transcript and video editor now have a minimum size. The divider can no longer shrink the transcript until its bottom toolbar overlaps (timecodes behind the buttons, export controls colliding) or crush the editor's controls — it stops before any data is lost. When a pane reaches that minimum, its pop-out button pulses to suggest popping it into its own window. Also, the 'N lines · M:SS' selection summary is now centered in the toolbar row instead of hugging the search box.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-24T04:34:10Z"
+  "released_at": "2026-12-24T05:22:26Z"
 }
