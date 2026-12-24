@@ -1,9 +1,9 @@
 {
-  "version": "0.7.23",
+  "version": "0.7.24",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.23/TraXcript-Setup-0.7.23.exe",
-  "sha256": "47d1740449bbf2e3809fcc097544ecda21122e9d72da11347a5e1213241c6439",
-  "notes": "\"Güncelleme kuruluyor\" splash'ı artık yanlış monitörde değil, en son kullanılan ekranda açılıyor. Pencerenin bulunduğu ekran artık anlık olarak (açılışta ve başka monitöre taşındığında) kaydediliyor; önceden yalnızca pencere elle kapatıldığında kaydediliyordu ve zorunlu güncellemeler uygulamayı anında kapattığı için bu bilgi eskiyip splash birincil monitöre düşüyordu. / The \"Installing update\" splash now opens on the screen you were last using instead of the primary monitor: the window's screen is remembered live (on show and on monitor change), not only on manual close, which updates skipped.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.24/TraXcript-Setup-0.7.24.exe",
+  "sha256": "efe2e203bfe5736d3bfb6d07221ce1bb2e6654cd54002855a51b1921fbcce79b",
+  "notes": "Dışa aktarma Dosya Adı alanına kendi adını yazdığında, oturum boyunca aktardığın her klip o adla gelir; artık her seferinde kaynak klipten yeni ad türetilmez (alanı temizlemek veya yeni bir izleme oturumu başlatmak otomatik adlandırmaya döndürür). Ayrıca Dosya Adı, Hedef ve Çıktı Formatı etiketleri baş harfleri büyük olacak şekilde düzenlendi. / Once you type your own export File Name, TraXcript keeps using it for every later clip this session instead of re-deriving one from the source clip; the File Name / Save To / Export Format labels are now title-cased.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-24T15:12:57Z"
+  "released_at": "2026-12-24T18:13:46Z"
 }
