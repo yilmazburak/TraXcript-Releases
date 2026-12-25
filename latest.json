@@ -1,9 +1,9 @@
 {
-  "version": "0.8.9",
+  "version": "0.8.10",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.8.9/TraXcript-Setup-0.8.9.exe",
-  "sha256": "0f9d5bd2a1bf33a565ff10663dd39eb010ca4ecca027ef3284f182de8134c6dd",
-  "notes": "Açılır menü vurgusu artık temanın rengi, kaçak mor değil: açılır listedeki arka plan/metin/seçim renkleri doğrudan tema paletinden geliyor; Windows'ta sızan varsayılan mor gitti. Uygulamadaki her renk temadan besleniyor. / The drop-down popup highlight is the theme colour, not a stray purple: the pop-up list's background/text/selection come straight from the theme palette; the default purple that leaked on Windows is gone. Every colour in the app is theme-driven.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.8.10/TraXcript-Setup-0.8.10.exe",
+  "sha256": "10949fbca581ca2fd3318ef2dacb1af92315dd24590f7f93145907d8b3e075d5",
+  "notes": "Artık her renk temadan geliyor — kaçak mor her yerde gitti. Uygulama palete sadık bir stille (Fusion) çiziliyor; böylece tüm açılır menüler (ayar kartları da Settings de) seçim vurgusunu işletim sisteminin varsayılan rengi yerine temanın renginde çiziyor. Açılır listede seçili satır metni sola kaymıyor; ana buton ile açılır menü arasına boşluk eklendi. / Every colour now comes from the theme — the stray purple is gone everywhere. The app renders with a palette-faithful style (Fusion), so all drop-downs (settings cards and the Settings page) draw their selection highlight in the theme colour instead of the OS default. The selected row no longer shifts its text left; added spacing between the last drop-down and the primary button.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-25T17:05:58Z"
+  "released_at": "2026-12-25T17:35:38Z"
 }
