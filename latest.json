@@ -1,9 +1,9 @@
 {
-  "version": "0.8.3",
+  "version": "0.8.4",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.8.3/TraXcript-Setup-0.8.3.exe",
-  "sha256": "f85c45cea226e73d62a6578f1ec79fe5e573fcbb784a88de23f24986478600b5",
-  "notes": "Zaman Kodlu ve Okunur Metin sekmeleri artık birebir aynı tek arama bileşenini (tek bir SearchBox) paylaşıyor; bir daha birbirinden farklı görünüp davranamazlar. Arama kutusu inceldi ve eşleşme gezinme okları küçüldü; iki satırlık eşleşme sayacı aynı kaldı. / The Timecoded and Readable tabs now share one and the same search component (a single SearchBox), so they can never drift apart again. The search box is slimmer and the match-navigation arrows are smaller; the two-line match counter is unchanged.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.8.4/TraXcript-Setup-0.8.4.exe",
+  "sha256": "f7758898051788c7b352a35114e989bfdd2c6fca9e8f8fd61b9b82078f5f1eb6",
+  "notes": "Arama kutusunun okları artık kutuyla aynı yükseklikte (kare) oldu; yanında küçük durmuyorlar. Kutu her iki sekmede de kompakt yüksekliğini koruyor. / The search box's up/down match-navigation arrows are now the same height as the box (square), so they no longer look too small next to it. The box keeps its compact height in both tabs.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-25T13:56:20Z"
+  "released_at": "2026-12-25T14:37:44Z"
 }
