@@ -1,9 +1,9 @@
 {
-  "version": "0.8.1",
+  "version": "0.8.2",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.8.1/TraXcript-Setup-0.8.1.exe",
-  "sha256": "1b0fad7eb9a8fbbe56a68a59fad5f83ce271556728bc9621c134a462864a2021",
-  "notes": "Arama her sekmenin başlık satırına taşındı ve yalnızca o sekmede arar. \"Yakında/kopyalandı\" gibi bildirimler artık anlık kaybolmuyor. İşlemci \"Compute\" alanı yeniden doluyor (float16/int8). Rail başlıkları düzenlendi: \"i\" bilgi balonları hizalı ve başlığın yanında, Modüller ana düğmesi canlı motor ışığı (çalışıyor=yeşil, durdu=kırmızı), \"Tümünü durdur\" açık modülleri hatırlayıp sırayla geri açıyor, çalışıyor ışığı daha sakin bir parıltı oldu. / Search moved into each tab's header and searches only within that tab. Toast notices (\"coming soon/copied\") no longer flash and vanish. The Processor \"Compute\" field is filled in again (float16/int8). Rail header polish: aligned \"i\" legend tooltips placed next to the title, the Modules master button is a live engine light (running=green, stopped=red), \"Stop all\" remembers the open modules and resumes them in order, and the running light is now a calmer glow.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.8.2/TraXcript-Setup-0.8.2.exe",
+  "sha256": "c371bd6642dc88725ffa8803bb12dfff5dcf72ad2220f50acc5543256958af41",
+  "notes": "Okunur Metin araması artık Zaman Kodlu ile birebir aynı: büyüteç, eşleşme sayacı (\"3 / 12\") ve yukarı/aşağı eşleşme gezinmesi; bulunan kelimeler transkriptle aynı amber renkte vurgulanıyor (mor seçim yok). \"i\" bilgi rozeti artık arka planla aynı dolguya sahip, göze batmıyor. \"i\" açıklama balonundaki renkli noktalar artık soluk \"kapalı/sırada\" noktasıyla aynı boyutta. / Readable Text search now matches the Timecoded one: magnifier, a match counter (\"3 / 12\") and up/down match navigation, with hits highlighted in the same amber as the transcript (no more purple selection). The \"i\" info badge now blends into the background so it no longer stands out. The coloured dots in the \"i\" legend are now the same size as the muted \"off/queued\" dot.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-25T10:44:00Z"
+  "released_at": "2026-12-25T11:41:05Z"
 }
