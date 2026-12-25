@@ -1,9 +1,9 @@
 {
-  "version": "0.8.7",
+  "version": "0.8.8",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.8.7/TraXcript-Setup-0.8.7.exe",
-  "sha256": "5cb93d4f20462475a0c546e79896e1c898529f19f197e11ac1144ae8dd1f587d",
-  "notes": "Açılır menüler kapalıyken de metni tam gösteriyor: en uzun öğeye göre genişliyor ve harflerin alt uzantıları (\"Original\"daki \"g\") kesilmiyor. Artık stray mor yok — tüm vurgular (metin seçimi, liste satırları, açılır menüler) temanın rengini kullanıyor. Uygulama zorunlu güncellemeden sonra kapandığı ekranda ve konumda açılıyor. / Drop-downs show their full text when closed (wide enough for the longest item, tall enough that descenders like the \"g\" in \"Original\" aren't clipped). No more stray purple — every highlight (text selection, list rows, drop-down popups) uses the theme colour. The app reopens on the same screen/place after a mandatory update.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.8.8/TraXcript-Setup-0.8.8.exe",
+  "sha256": "9098a93432454095971451aa87d4a79dcf50a0442dcf161b87058f0f458260e2",
+  "notes": "\"i\" legend'lerindeki renkli noktalar artık gri \"off\" halkasıyla aynı, daha büyük boyutta. Ayar kartındaki açılır menülere açık bir minimum yükseklik verildi; böylece \"Original\"daki \"g\" gibi harflerin altları kesilmiyor. / The coloured dots in the \"i\" legends are now the same, larger size as the grey \"off\" ring. The settings-card drop-downs got an explicit minimum height, so descenders like the \"g\" in \"Original\" are no longer clipped.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-25T16:25:26Z"
+  "released_at": "2026-12-25T16:51:00Z"
 }
