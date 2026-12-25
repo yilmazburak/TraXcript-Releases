@@ -1,9 +1,9 @@
 {
-  "version": "0.8.6",
+  "version": "0.8.7",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.8.6/TraXcript-Setup-0.8.6.exe",
-  "sha256": "ec7ffa4a3e7942b26f14ef4462917ea135c28a9279fdd6ee2277606bf0544d95",
-  "notes": "MODÜLLER ışıkları FILES ışıklarıyla aynı boyutta ve daha belirgin atıyor: çalışan yeşil modül ışığı büyüdü ve nabzı güçlendi (genişleyen halka + daha parlak hale). Ayar kartındaki açılır listeler artık metni kesmiyor; en uzun öğeye göre genişliyor. / MODULES lights now match the FILES lights and pulse more clearly: the running green light is larger with a stronger pulse (expanding ring + brighter halo). Settings-card drop-downs no longer clip their text and widen to fit the longest item.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.8.7/TraXcript-Setup-0.8.7.exe",
+  "sha256": "5cb93d4f20462475a0c546e79896e1c898529f19f197e11ac1144ae8dd1f587d",
+  "notes": "Açılır menüler kapalıyken de metni tam gösteriyor: en uzun öğeye göre genişliyor ve harflerin alt uzantıları (\"Original\"daki \"g\") kesilmiyor. Artık stray mor yok — tüm vurgular (metin seçimi, liste satırları, açılır menüler) temanın rengini kullanıyor. Uygulama zorunlu güncellemeden sonra kapandığı ekranda ve konumda açılıyor. / Drop-downs show their full text when closed (wide enough for the longest item, tall enough that descenders like the \"g\" in \"Original\" aren't clipped). No more stray purple — every highlight (text selection, list rows, drop-down popups) uses the theme colour. The app reopens on the same screen/place after a mandatory update.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-25T16:00:46Z"
+  "released_at": "2026-12-25T16:25:26Z"
 }
