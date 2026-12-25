@@ -1,9 +1,9 @@
 {
-  "version": "0.8.2",
+  "version": "0.8.3",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.8.2/TraXcript-Setup-0.8.2.exe",
-  "sha256": "c371bd6642dc88725ffa8803bb12dfff5dcf72ad2220f50acc5543256958af41",
-  "notes": "Okunur Metin araması artık Zaman Kodlu ile birebir aynı: büyüteç, eşleşme sayacı (\"3 / 12\") ve yukarı/aşağı eşleşme gezinmesi; bulunan kelimeler transkriptle aynı amber renkte vurgulanıyor (mor seçim yok). \"i\" bilgi rozeti artık arka planla aynı dolguya sahip, göze batmıyor. \"i\" açıklama balonundaki renkli noktalar artık soluk \"kapalı/sırada\" noktasıyla aynı boyutta. / Readable Text search now matches the Timecoded one: magnifier, a match counter (\"3 / 12\") and up/down match navigation, with hits highlighted in the same amber as the transcript (no more purple selection). The \"i\" info badge now blends into the background so it no longer stands out. The coloured dots in the \"i\" legend are now the same size as the muted \"off/queued\" dot.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.8.3/TraXcript-Setup-0.8.3.exe",
+  "sha256": "f85c45cea226e73d62a6578f1ec79fe5e573fcbb784a88de23f24986478600b5",
+  "notes": "Zaman Kodlu ve Okunur Metin sekmeleri artık birebir aynı tek arama bileşenini (tek bir SearchBox) paylaşıyor; bir daha birbirinden farklı görünüp davranamazlar. Arama kutusu inceldi ve eşleşme gezinme okları küçüldü; iki satırlık eşleşme sayacı aynı kaldı. / The Timecoded and Readable tabs now share one and the same search component (a single SearchBox), so they can never drift apart again. The search box is slimmer and the match-navigation arrows are smaller; the two-line match counter is unchanged.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-25T11:41:05Z"
+  "released_at": "2026-12-25T13:56:20Z"
 }
