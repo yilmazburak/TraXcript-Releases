@@ -1,9 +1,9 @@
 {
-  "version": "0.8.5",
+  "version": "0.8.6",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.8.5/TraXcript-Setup-0.8.5.exe",
-  "sha256": "016cba2c09fb96583733bf7b75a9547c5da6fcd3542198d97776e76ad00955c4",
-  "notes": "Zaman Kodlu'yu açtığınızda, zaten SRT'si olan klipler model yüklenirken hemen ekranda görünür — boş bekleme yok; ilerlemeyi soldaki MODÜLLER panelinden takip edersiniz. Her sekmenin başlık barı artık arama kutusu gelse de gelmese de aynı yükseklikte. Model yüklenirken ana motor düğmesi amber kalıyor ama basılamıyor (nedeni toast ile bildirilir). Arama kutusu yazınca büyümüyor: sayacın yeri baştan ayrıldı, sayaç yalnızca yazınca görünür. / When you turn on Timecoded, clips that already have an SRT show instantly while the model loads — no empty wait; follow progress in the MODULES panel. Each tab header keeps the same height with or without the search box. While the model loads the master engine button stays amber but can't be pressed (a toast explains why). The search box no longer grows when you type: the counter space is reserved and the counter only shows once you type.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.8.6/TraXcript-Setup-0.8.6.exe",
+  "sha256": "ec7ffa4a3e7942b26f14ef4462917ea135c28a9279fdd6ee2277606bf0544d95",
+  "notes": "MODÜLLER ışıkları FILES ışıklarıyla aynı boyutta ve daha belirgin atıyor: çalışan yeşil modül ışığı büyüdü ve nabzı güçlendi (genişleyen halka + daha parlak hale). Ayar kartındaki açılır listeler artık metni kesmiyor; en uzun öğeye göre genişliyor. / MODULES lights now match the FILES lights and pulse more clearly: the running green light is larger with a stronger pulse (expanding ring + brighter halo). Settings-card drop-downs no longer clip their text and widen to fit the longest item.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-25T15:34:44Z"
+  "released_at": "2026-12-25T16:00:46Z"
 }
