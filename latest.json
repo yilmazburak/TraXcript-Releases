@@ -1,9 +1,9 @@
 {
-  "version": "0.9.0",
+  "version": "0.9.1",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.0/TraXcript-Setup-0.9.0.exe",
-  "sha256": "7dd49447bccba064eacb73d7b4eadd6f9bc3cda1e621f8701a3ee0ac377e5e5e",
-  "notes": "Yeni \"Konular\" sekmesi: Okunur Metin açıkken yerel AI modeli transkripti etiketli, renk kodlu konu bölümlerine ayırır. Her blokta tıklanınca Zaman Kodlu sekmesinde o ana atlayan bir timecode ve daraltıp açılabilen başlık var; metin ve etiket dili ayrı seçilir; blok stili (Kart/Sol şerit/Renkli zemin) Ayarlar'da; Kopyala/.txt/.docx dışa aktarma. / New \"Topics\" tab: with Readable Text on, the local AI model groups the transcript into labelled, colour-coded topical sections. Each block has a clickable timecode that jumps to that moment in the Timecoded tab and a collapsible header; text and label language are chosen separately; block style (Card/Left stripe/Tinted) is in Settings; Copy/.txt/.docx export.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.1/TraXcript-Setup-0.9.1.exe",
+  "sha256": "fa480119ff7b3d94813a2ddeb6b99488bd50586d3eb544cd906f98d9a9d33e11",
+  "notes": "Konular: solda konu başlıkları paneli (anahat), A/B/C blok stilleri tasarıma uygun hâle getirildi, sekmeye arama çubuğu eklendi. Tüm açılır menüler tek standarda oturdu (liste hep kutunun altında). AI yüklenemezse artık gerçek hata sebebi gösteriliyor. / Topics: left outline panel of headings, block styles A/B/C fixed to the design, and a search bar. All drop-downs standardised (list always opens below). The AI now shows the real reason when the local model can't load.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-25T19:16:43Z"
+  "released_at": "2026-12-25T20:15:29Z"
 }
