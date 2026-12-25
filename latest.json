@@ -1,9 +1,9 @@
 {
-  "version": "0.7.24",
+  "version": "0.8.0",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.7.24/TraXcript-Setup-0.7.24.exe",
-  "sha256": "efe2e203bfe5736d3bfb6d07221ce1bb2e6654cd54002855a51b1921fbcce79b",
-  "notes": "Dışa aktarma Dosya Adı alanına kendi adını yazdığında, oturum boyunca aktardığın her klip o adla gelir; artık her seferinde kaynak klipten yeni ad türetilmez (alanı temizlemek veya yeni bir izleme oturumu başlatmak otomatik adlandırmaya döndürür). Ayrıca Dosya Adı, Hedef ve Çıktı Formatı etiketleri baş harfleri büyük olacak şekilde düzenlendi. / Once you type your own export File Name, TraXcript keeps using it for every later clip this session instead of re-deriving one from the source clip; the File Name / Save To / Export Format labels are now title-cased.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.8.0/TraXcript-Setup-0.8.0.exe",
+  "sha256": "5016ccc6adfc905d157aefe796cbcd48ca0f17a9d8775811e65e6097b1414c5f",
+  "notes": "Transkript alanı çok sekmeli bir çalışma alanına dönüştü (Zaman Kodlu → Okunur Metin → Konular → Analiz) ve tamamen çevrimdışı, yerel bir yapay zekâ modeliyle çalışan \"Okunur Metin\" görünümü eklendi: ham transkripti timecode'suz, akıcı paragraflara dönüştürür, .txt/.docx olarak dışa aktarır. Sol rail yeniden yapıldı: İşlemci (canlı VRAM barı), Modüller (canlı durum ışıkları) ve Files (sürükle-bırak ile .mp4 ekleme). İzlenen klasör Ayarlar → Kaynak'a taşındı. / The transcript area is now a multi-tab workspace (Timecoded → Readable Text → Topics → Analysis) with a fully offline, local-AI \"Readable Text\" view that turns the raw transcript into clean, timecode-free paragraphs and exports to .txt/.docx. The left rail was rebuilt: Processor (live VRAM bar), Modules (live status lights) and Files (drag-and-drop .mp4). The watched folder moved to Settings → Source.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-24T18:13:46Z"
+  "released_at": "2026-12-25T07:58:49Z"
 }
