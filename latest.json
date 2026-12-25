@@ -1,9 +1,9 @@
 {
-  "version": "0.8.8",
+  "version": "0.8.9",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.8.8/TraXcript-Setup-0.8.8.exe",
-  "sha256": "9098a93432454095971451aa87d4a79dcf50a0442dcf161b87058f0f458260e2",
-  "notes": "\"i\" legend'lerindeki renkli noktalar artık gri \"off\" halkasıyla aynı, daha büyük boyutta. Ayar kartındaki açılır menülere açık bir minimum yükseklik verildi; böylece \"Original\"daki \"g\" gibi harflerin altları kesilmiyor. / The coloured dots in the \"i\" legends are now the same, larger size as the grey \"off\" ring. The settings-card drop-downs got an explicit minimum height, so descenders like the \"g\" in \"Original\" are no longer clipped.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.8.9/TraXcript-Setup-0.8.9.exe",
+  "sha256": "0f9d5bd2a1bf33a565ff10663dd39eb010ca4ecca027ef3284f182de8134c6dd",
+  "notes": "Açılır menü vurgusu artık temanın rengi, kaçak mor değil: açılır listedeki arka plan/metin/seçim renkleri doğrudan tema paletinden geliyor; Windows'ta sızan varsayılan mor gitti. Uygulamadaki her renk temadan besleniyor. / The drop-down popup highlight is the theme colour, not a stray purple: the pop-up list's background/text/selection come straight from the theme palette; the default purple that leaked on Windows is gone. Every colour in the app is theme-driven.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-25T16:51:00Z"
+  "released_at": "2026-12-25T17:05:58Z"
 }
