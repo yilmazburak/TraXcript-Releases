@@ -1,9 +1,9 @@
 {
-  "version": "0.9.5",
+  "version": "0.9.6",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.5/TraXcript-Setup-0.9.5.exe",
-  "sha256": "3ca7af9819feaabf256007797d5d82e4206ec396d3e616bbe0b9ca9f44b0b7e9",
-  "notes": "Büyük modelin %0'a dönmesi ve programın kilitlenmesi giderildi; karta sığmayan model artık otomatik CPU'da çalışıyor; indirme/yükleme ilerlemesi başlat tuşunun içinde gösteriliyor. / Fixed the big model restarting at 0% and the app hanging; a model too big for the GPU now runs on the CPU; download/load progress shows inside the start button.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.6/TraXcript-Setup-0.9.6.exe",
+  "sha256": "a43654ec0a2ecd1fda787c8232fd1615e610fc0593a704fb34abf3af8ed2896c",
+  "notes": "Karta sığmayan modelde AI metninin \"oluşturuluyor…\"da takılması giderildi (asıl \"generate olamadı\" sebebi); model artık boş VRAM'e göre yerleştiriliyor, sığmazsa baştan CPU'da çalışıp belgeyi üretiyor. Rail'e CPU kullanım kartı + MODELLER kartı eklendi (hangi model GPU'da/CPU'da). / Fixed AI text hanging on \"generating…\" when a model was too big for the GPU; the model is now placed by free VRAM and runs on the CPU if it won't fit. Added a CPU-usage card and a MODELS card (which model runs on GPU/CPU) to the rail.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-26T02:42:53Z"
+  "released_at": "2026-12-26T03:39:27Z"
 }
