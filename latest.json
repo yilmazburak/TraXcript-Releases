@@ -1,9 +1,9 @@
 {
-  "version": "0.9.7",
+  "version": "0.9.8",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.7/TraXcript-Setup-0.9.7.exe",
-  "sha256": "29903f0b5754cc1708745d8276433d0973779a1ba2da31043afa274a2a717b47",
-  "notes": "1. sekme (Zaman Kodlu) artık başka bir sekme yüzünden çökmez: LLM'i CPU'da yüklerken oluşan negatif-uyku çökmesi giderildi ve LLM birkaç çekirdeği boşta bırakacak şekilde kısıtlandı. Rail'de üst kart artık GPU (CPU ile simetrik: Yük + VRAM) ve MODELLER satırları ASR·Whisper / LLM·Qwen biçiminde, compute/boyut üzerine gelince görünüyor. / Tab 1 can no longer be crashed by another tab (negative-sleep fix + CPU LLM thread cap). The rail's top card is now a GPU card matching the CPU card, and MODELS rows show ASR·Whisper / LLM·Qwen with compute/size on hover.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.8/TraXcript-Setup-0.9.8.exe",
+  "sha256": "af23e2910b5847ef26ff1e021db9a9da95ef9ce78aa28110a5e92d59d2974cdf",
+  "notes": "Rail'deki GPU ve CPU kartları yaklaşık yarı yükseklikte (aynı veriler, tek satırda; uzun adlar fareyle görünür). Model indirme/yükleme/çalışma durumu artık tetik düğmelerinde değil MODELS kartında: indirilirken amber pasta dilimi, yüklenirken dönen halka, çalışırken yeşil nabız, yüklenince yeşil tik (Whisper + LLM). Konular sekmesinde bir konunun zaman aralığına tıklamak o aralığı video editöründe açıyor; sol anahattaki başlığa tıklamak artık konuya gidiyor. Karta sığmayan model seçilince uyarı çıkıyor. Sığmayan model anında eleniyor (uzun 'bad allocation' beklemesi yok). Günlük dosyaları artık ayrı bir 'logs' klasöründe. / The rail's GPU and CPU cards are about half as tall (same data, one line; long names on hover). Model download/load/run status moved off the trigger buttons onto the MODELS card: a filling amber pie while downloading, a spinner while loading, a green pulse while running, a green check once loaded (Whisper + LLM). In the Topics tab, clicking a topic's time range opens that span in the video editor, and clicking an outline heading now jumps to the topic. A warning appears when the chosen model won't fit the card. Oversized models fail fast (no long 'bad allocation' wait). Log files now live in a separate 'logs' folder.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-26T09:04:14Z"
+  "released_at": "2026-12-26T11:50:53Z"
 }
