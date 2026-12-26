@@ -1,9 +1,9 @@
 {
-  "version": "0.9.6",
+  "version": "0.9.7",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.6/TraXcript-Setup-0.9.6.exe",
-  "sha256": "a43654ec0a2ecd1fda787c8232fd1615e610fc0593a704fb34abf3af8ed2896c",
-  "notes": "Karta sığmayan modelde AI metninin \"oluşturuluyor…\"da takılması giderildi (asıl \"generate olamadı\" sebebi); model artık boş VRAM'e göre yerleştiriliyor, sığmazsa baştan CPU'da çalışıp belgeyi üretiyor. Rail'e CPU kullanım kartı + MODELLER kartı eklendi (hangi model GPU'da/CPU'da). / Fixed AI text hanging on \"generating…\" when a model was too big for the GPU; the model is now placed by free VRAM and runs on the CPU if it won't fit. Added a CPU-usage card and a MODELS card (which model runs on GPU/CPU) to the rail.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.7/TraXcript-Setup-0.9.7.exe",
+  "sha256": "29903f0b5754cc1708745d8276433d0973779a1ba2da31043afa274a2a717b47",
+  "notes": "1. sekme (Zaman Kodlu) artık başka bir sekme yüzünden çökmez: LLM'i CPU'da yüklerken oluşan negatif-uyku çökmesi giderildi ve LLM birkaç çekirdeği boşta bırakacak şekilde kısıtlandı. Rail'de üst kart artık GPU (CPU ile simetrik: Yük + VRAM) ve MODELLER satırları ASR·Whisper / LLM·Qwen biçiminde, compute/boyut üzerine gelince görünüyor. / Tab 1 can no longer be crashed by another tab (negative-sleep fix + CPU LLM thread cap). The rail's top card is now a GPU card matching the CPU card, and MODELS rows show ASR·Whisper / LLM·Qwen with compute/size on hover.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-26T03:39:27Z"
+  "released_at": "2026-12-26T09:04:14Z"
 }
