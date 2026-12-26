@@ -1,9 +1,9 @@
 {
-  "version": "0.9.4",
+  "version": "0.9.5",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.4/TraXcript-Setup-0.9.4.exe",
-  "sha256": "fe6807121306f3c6cb709832e156f5f807ae1d75ac055019669bbf721e58b434",
-  "notes": "AI çalışma zamanı başlatma hatası giderildi (module() takes at most 2 arguments); yerel model artık yükleniyor. İlerleme çubuğu sorun çıkarırsa indirme düz moda geri düşüyor. / Fixed the AI runtime start error (module() takes at most 2 arguments); the local model now loads. The download falls back to a plain fetch if the progress bar misbehaves.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.5/TraXcript-Setup-0.9.5.exe",
+  "sha256": "3ca7af9819feaabf256007797d5d82e4206ec396d3e616bbe0b9ca9f44b0b7e9",
+  "notes": "Büyük modelin %0'a dönmesi ve programın kilitlenmesi giderildi; karta sığmayan model artık otomatik CPU'da çalışıyor; indirme/yükleme ilerlemesi başlat tuşunun içinde gösteriliyor. / Fixed the big model restarting at 0% and the app hanging; a model too big for the GPU now runs on the CPU; download/load progress shows inside the start button.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-25T21:32:25Z"
+  "released_at": "2026-12-26T02:42:53Z"
 }
