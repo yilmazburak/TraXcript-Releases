@@ -1,9 +1,9 @@
 {
-  "version": "0.9.17",
+  "version": "0.9.18",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.17/TraXcript-Setup-0.9.17.exe",
-  "sha256": "2b4be18d9d25db086b18d5717aa6362caf288bb13d4c913c8eb816f923ecc33d",
-  "notes": "Çeviride paragraflama düzeltildi: farklı dile çevrilen Okunur Metin artık orijinali kadar zengin paragraflanıyor, Konular da eksilmiyor. Dil açılır listeleri ekran dışına taşmıyor; kutu ekranın neresinde olursa olsun en alttaki diller seçilebiliyor. Ayrıca bakım/test için bazı geliştirici ayarları eklendi (transkripsiyonu etkilemez). / Translated Okunur Metin is paragraphed as richly as the original again (and Konular is no longer short). Language drop-downs never run off the screen — the bottom entries are always reachable wherever the box sits. Some developer settings were also added for maintenance and testing (they never affect transcription).\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.18/TraXcript-Setup-0.9.18.exe",
+  "sha256": "8ba021c107fa259a082b120feeed86f217b7c46b8555da6a2d3a51ec6f90623e",
+  "notes": "Küçük bir bakım güncellemesi: bakım/test için geliştirici ayarlarında düzenleme yapıldı (transkripsiyonu etkilemez). / A small maintenance update: adjustments to the developer settings for maintenance and testing (they never affect transcription).\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-27T10:47:03Z"
+  "released_at": "2026-12-27T11:45:51Z"
 }
