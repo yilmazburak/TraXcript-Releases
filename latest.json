@@ -1,9 +1,9 @@
 {
-  "version": "0.9.18",
+  "version": "0.9.19",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.18/TraXcript-Setup-0.9.18.exe",
-  "sha256": "8ba021c107fa259a082b120feeed86f217b7c46b8555da6a2d3a51ec6f90623e",
-  "notes": "Küçük bir bakım güncellemesi: bakım/test için geliştirici ayarlarında düzenleme yapıldı (transkripsiyonu etkilemez). / A small maintenance update: adjustments to the developer settings for maintenance and testing (they never affect transcription).\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.19/TraXcript-Setup-0.9.19.exe",
+  "sha256": "37e2bb7c8fa294fa40e17ed67a12c195a75f2d50ed963402ec5b5cf580cb5e84",
+  "notes": "Küçük bir bakım güncellemesi: geliştirici ayarlarına bir test bölümü eklendi (transkripsiyonu etkilemez). / A small maintenance update: added a test section to the developer settings (it never affects transcription).\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-27T11:45:51Z"
+  "released_at": "2026-12-27T15:00:14Z"
 }
