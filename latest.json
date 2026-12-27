@@ -1,9 +1,9 @@
 {
-  "version": "0.9.22",
+  "version": "0.9.23",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.22/TraXcript-Setup-0.9.22.exe",
-  "sha256": "ba2bec07a53ada1d8803693ac9aaf65e6c4a3f2e1e9fa5f3c644bb26ddac65e1",
-  "notes": "Küçük bir bakım güncellemesi: geliştirici test bölümü iyileştirildi (zaman kodlu örnek gösterimi); transkripsiyonu etkilemez. / A small maintenance update: the developer test section was improved (timed sample display); it never affects transcription.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.23/TraXcript-Setup-0.9.23.exe",
+  "sha256": "bdef02b5277a2b23c88256db3ab22e7c24e72ff717ee27cf4da4d2a3f9b00b65",
+  "notes": "Okunur Metin ve Konular için daha doğal, daha doğru çeviri: çeviri artık özel, çevrimdışı bir çeviri motoruyla yapılıyor; isimler ve sayılar korunuyor, paragraflar daha temiz. / More natural, more accurate translation for Okunur Metin and Konular: translation now runs on a dedicated, offline translation engine; names and numbers are preserved and paragraphs are cleaner.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-27T19:02:52Z"
+  "released_at": "2026-12-27T21:40:02Z"
 }
