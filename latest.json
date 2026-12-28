@@ -1,9 +1,9 @@
 {
-  "version": "0.9.26",
+  "version": "0.9.27",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.26/TraXcript-Setup-0.9.26.exe",
-  "sha256": "87cb9f08898e2b321962bd7bc75f463f22f18022443b48f60d1e2aacecbeea79",
-  "notes": "Metin özellikleri için opsiyonel bulut yapay zekâ (Groq) — kendi ücretsiz API anahtarınızla, yerel GPU yükü olmadan çok daha yüksek kalite; konuşmadan-metne tamamen yerelde kalır. Ayrıca: motorun aynı cümleyi defalarca tekrarladığı bölümler otomatik yeniden okunup düzeltiliyor; önizleme sesi Windows varsayılan çıkışını takip ediyor; ray düğmeleri rötuşlandı; daha açık bekleme mesajı. / Optional cloud AI (Groq) for the text features — much higher quality with your own free API key and no local GPU load; speech-to-text stays fully on your machine. Also: stretches where the engine loops the same line are re-read and fixed automatically; preview audio follows the Windows default output; rail buttons polished; clearer waiting message.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.27/TraXcript-Setup-0.9.27.exe",
+  "sha256": "bd8f976e7288ecfad23debdae6a7a065976f87ea04846e36afaa2e3710b24555",
+  "notes": "Mükerrer satır onarımı artık tek bir satırın içinde oluşan döngüleri de yakalıyor (aynı ifadenin defalarca tekrarlandığı tek altyazı). Ayrıca onarım, bir satıra dokunmadan önce motorun güvenini kontrol ediyor: mitingde defalarca atılan gerçek bir slogan gibi yüksek-güvenli tekrarlar söylendiği gibi korunuyor, yalnızca düşük-güvenli (halüsinasyon) döngüler düzeltiliyor. Transkripsiyon hızı etkilenmez. / The repeated-line repair now also catches loops inside a single line (one caption with the same phrase over and over). The repair also checks the engine's confidence before touching a line: genuinely repeated speech — a slogan chanted over and over at a rally — is kept exactly as said, and only low-confidence (hallucinated) loops are repaired. Transcription speed is unaffected.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-28T16:53:09Z"
+  "released_at": "2026-12-28T19:03:37Z"
 }
