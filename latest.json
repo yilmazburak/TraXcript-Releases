@@ -1,9 +1,9 @@
 {
-  "version": "0.9.25",
+  "version": "0.9.26",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.25/TraXcript-Setup-0.9.25.exe",
-  "sha256": "be03d8f324308c8d3db3c398bd14ece935fa054bfe3584d4be9c33d0253cb157",
-  "notes": "Model Yöneticisi her açılışta yarıda kalan indirmelerden kalan boş model kalıntılarını temizliyor; Modeller kartındaki aygıt rozetleri/etiketleri ve dişli düğmesi düzeltildi; Geliştirici düğmesinin yanıp sönmesi geri geldi; güncelleme açılış ekranı artık görev çubuğunda TraXcript simgesini gösteriyor. / The Model Manager now clears empty model leftovers from interrupted downloads on open; the Models card device chips/tags and gear button are fixed; the Developer button pulse is restored; the update splash now shows the TraXcript icon in the taskbar.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.26/TraXcript-Setup-0.9.26.exe",
+  "sha256": "87cb9f08898e2b321962bd7bc75f463f22f18022443b48f60d1e2aacecbeea79",
+  "notes": "Metin özellikleri için opsiyonel bulut yapay zekâ (Groq) — kendi ücretsiz API anahtarınızla, yerel GPU yükü olmadan çok daha yüksek kalite; konuşmadan-metne tamamen yerelde kalır. Ayrıca: motorun aynı cümleyi defalarca tekrarladığı bölümler otomatik yeniden okunup düzeltiliyor; önizleme sesi Windows varsayılan çıkışını takip ediyor; ray düğmeleri rötuşlandı; daha açık bekleme mesajı. / Optional cloud AI (Groq) for the text features — much higher quality with your own free API key and no local GPU load; speech-to-text stays fully on your machine. Also: stretches where the engine loops the same line are re-read and fixed automatically; preview audio follows the Windows default output; rail buttons polished; clearer waiting message.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-28T09:09:08Z"
+  "released_at": "2026-12-28T16:53:09Z"
 }
