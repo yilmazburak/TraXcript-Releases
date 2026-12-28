@@ -1,9 +1,9 @@
 {
-  "version": "0.9.24",
+  "version": "0.9.25",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.24/TraXcript-Setup-0.9.24.exe",
-  "sha256": "fe4f2d9d7b1a30e7779dc982b73eca8d770b9cb13344b492d831be615fdcdff4",
-  "notes": "Çeviri modeli artık Modeller kartında ve Model Yöneticisi'nde canlı durum + log ile görünür; güç düğmesi modül kontrolüyle birleştirildi; geliştirici penceresi ve güncelleme açılış ikonu düzeltmeleri. / The translation model now shows live status + logs in the Models card and Model Manager; the power button is unified with the module control; developer window and update-splash icon fixes.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.25/TraXcript-Setup-0.9.25.exe",
+  "sha256": "be03d8f324308c8d3db3c398bd14ece935fa054bfe3584d4be9c33d0253cb157",
+  "notes": "Model Yöneticisi her açılışta yarıda kalan indirmelerden kalan boş model kalıntılarını temizliyor; Modeller kartındaki aygıt rozetleri/etiketleri ve dişli düğmesi düzeltildi; Geliştirici düğmesinin yanıp sönmesi geri geldi; güncelleme açılış ekranı artık görev çubuğunda TraXcript simgesini gösteriyor. / The Model Manager now clears empty model leftovers from interrupted downloads on open; the Models card device chips/tags and gear button are fixed; the Developer button pulse is restored; the update splash now shows the TraXcript icon in the taskbar.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-28T04:22:49Z"
+  "released_at": "2026-12-28T09:09:08Z"
 }
