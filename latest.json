@@ -1,9 +1,9 @@
 {
-  "version": "0.9.27",
+  "version": "0.9.28",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.27/TraXcript-Setup-0.9.27.exe",
-  "sha256": "bd8f976e7288ecfad23debdae6a7a065976f87ea04846e36afaa2e3710b24555",
-  "notes": "Mükerrer satır onarımı artık tek bir satırın içinde oluşan döngüleri de yakalıyor (aynı ifadenin defalarca tekrarlandığı tek altyazı). Ayrıca onarım, bir satıra dokunmadan önce motorun güvenini kontrol ediyor: mitingde defalarca atılan gerçek bir slogan gibi yüksek-güvenli tekrarlar söylendiği gibi korunuyor, yalnızca düşük-güvenli (halüsinasyon) döngüler düzeltiliyor. Transkripsiyon hızı etkilenmez. / The repeated-line repair now also catches loops inside a single line (one caption with the same phrase over and over). The repair also checks the engine's confidence before touching a line: genuinely repeated speech — a slogan chanted over and over at a rally — is kept exactly as said, and only low-confidence (hallucinated) loops are repaired. Transcription speed is unaffected.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.28/TraXcript-Setup-0.9.28.exe",
+  "sha256": "cecb504dd432dc88a3d44db961f1cff2ff036515c4dfe00eaa4f795e2d9c47bc",
+  "notes": "Mükerrer satır onarımı yeniden güvenilir: artık tespit edilen her tekrar döngüsü kaldırılıyor. Aynı satır art arda yalnızca iki kez bile geçse, ya da tek bir altyazının içindeki aynı ifade üst üste üretilse, o ses yeniden okunup gerçekte söylenene indirgeniyor. Normal kelime ikilemesi ('çok çok' gibi) olduğu gibi bırakılıyor. Ayar gerektirmez, transkripsiyon hızı etkilenmez. / The repeated-line repair is reliable again: every detected repetition loop is now removed. Whenever the same line — even just twice in a row — or the same phrase inside one caption is emitted over and over, it is re-read from the audio and collapsed to what was actually said. Ordinary word doubling (like 'çok çok') is left untouched. Nothing to configure, transcription speed is unaffected.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-28T19:03:37Z"
+  "released_at": "2026-12-28T20:55:20Z"
 }
