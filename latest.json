@@ -1,9 +1,9 @@
 {
-  "version": "0.9.32",
+  "version": "0.9.33",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.32/TraXcript-Setup-0.9.32.exe",
-  "sha256": "5a08f475ecd9f5ca85cdfaeb1291cc1c0767e91a297296779f20fab6029f8bf6",
-  "notes": "Groq 'model yok' hatası düzeltildi: Groq eski varsayılan modeli emekliye ayırdığı için her metin üretimi 'model yok ya da erişiminiz yok' hatası veriyordu. Varsayılan artık güncel bir Groq modeli (GPT-OSS 120B), model listesi bugünkü modellerle yenilendi (Türkçe için çok iyi olan bir Qwen seçeneği dahil) ve emekliye ayrılmış bir modele işaret eden kayıtlı seçim otomatik düzeltiliyor. GROQ kartı artık token/istek sayısı yerine kullanımını yüzde olarak gösteriyor. Ayrıca Okunur Metin ve Konular ayar kartındaki kırpılma düzeltildi. / Fixes the Groq 'model does not exist' error: Groq retired the old default model, so every text run failed with 'the model does not exist or you do not have access to it'. The default is now a current Groq model (GPT-OSS 120B), the model list is refreshed with today's models (including a Qwen option that's great for Turkish), and a stored choice pointing at a retired model is healed automatically. The GROQ card now shows usage as a percentage instead of raw token/request counts. The clipped settings card on the Readable Text and Topics tabs is also fixed.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.33/TraXcript-Setup-0.9.33.exe",
+  "sha256": "926119ed83efb44237432043c923e45f6fbbfab087ddb33f1487a1a6ada6edaf",
+  "notes": "TraXcript artık yalnızca transkripsiyona odaklanıyor: Okunur Metin, Konular ve Analiz sekmeleri — ve arkalarındaki her şey — kaldırıldı. Ana görünüm yeniden tek bir zaman kodlu transkript: klasörü izle, klipleri canlı transkript et, düzenle ve dışa aktar. Kurulacak fazladan bir şey yok (API anahtarı yok, metin üretim arka ucu yok); ana ray daha sade ve hiçbir şey GPU için transkripsiyonla yarışmıyor. Transkriptleriniz ve dışa aktarmalarınız aynen önceki gibi çalışıyor. / TraXcript now focuses purely on transcription: the Readable Text, Topics and Analysis tabs — and everything behind them — have been removed. The main view is a single timecoded transcript again: watch a folder, transcribe clips live, edit, and export. Nothing extra to set up (no API key, no text-generation backend); the home rail is leaner and nothing competes with transcription for the GPU. Your transcripts and exports work exactly as before.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-29T09:58:41Z"
+  "released_at": "2026-12-29T13:20:10Z"
 }
