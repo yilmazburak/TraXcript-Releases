@@ -1,9 +1,9 @@
 {
-  "version": "0.9.29",
+  "version": "0.9.30",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.29/TraXcript-Setup-0.9.29.exe",
-  "sha256": "dc1804e3a506b7298c6d7027d65f79d9bfa8a21b4966ef85f8da845c4b899e1b",
-  "notes": "Metin özellikleri (Okunur Metin, Konular) artık yalnızca Groq'ta çalışıyor: Model Yöneticisi'nden girdiğiniz kendi API anahtarınızla. İyi çalışmayan çevrimdışı yerel model ve ayrı cihaz-içi çeviri modeli kaldırıldı — artık gigabaytlarca indirme, VRAM uyarısı veya model/cihaz seçimi yok; her sekmede kalan tek seçim çıktı dili. Konuşmadan yazıya kısmı değişmedi: Whisper hâlâ yerel olarak GPU'nuzda çalışır. / The text features (Readable, Topics) now run only on Groq, with your own API key set in the Models Manager. The offline local model and the separate on-device translation model — which never worked well — have been removed: no more multi-gigabyte downloads, VRAM warnings, or model/device pickers; the only choice left per tab is the output language. Speech-to-text is unchanged: Whisper still runs locally on your GPU.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.30/TraXcript-Setup-0.9.30.exe",
+  "sha256": "ae634c250f519a1812f5563a30c6f260e440b2e0e037a232a8ff181461f80f2f",
+  "notes": "Groq bağlantı sorunları artık doğrudan tanılama logundan teşhis edilebilir: bir API anahtarı bağlantı testinden geçemediğinde ya da bir metin üretim çağrısı reddedildiğinde, Groq'un döndürdüğü tam HTTP kodu ve ham cevap loga yazılır — böylece yanlış/süresi dolmuş bir anahtar ile engellenmiş bir bağlantı ayırt edilebilir. Anahtar logga asla yazılmaz; yalnızca güvenli bir parmak izi (uzunluk ve 'gsk_' biçimi) kaydedilir. Logu Hakkında → Tanılama'dan açabilirsiniz. / Groq connection problems are now diagnosable straight from the diagnostic log: when an API key fails the connection test or a text generation call is rejected, Groq's exact HTTP status and raw response are logged — so a wrong/expired key can be told apart from a blocked connection. The key is never written to the log; only a safe fingerprint (its length and 'gsk_' shape) is recorded. Open the log from About → Diagnostics.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-29T03:56:12Z"
+  "released_at": "2026-12-29T04:46:46Z"
 }
