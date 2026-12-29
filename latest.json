@@ -1,9 +1,9 @@
 {
-  "version": "0.9.31",
+  "version": "0.9.32",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.31/TraXcript-Setup-0.9.31.exe",
-  "sha256": "5b37c5073e563c8739562efd5fa24cf1dde6ad806002a27aaad566375aa8fd13",
-  "notes": "Groq'un Cloudflare tarafından engellenmesi ('error code: 1010') düzeltildi: Groq sunucuları Cloudflare'in arkasında ve istekleri imzasına göre reddediyordu (HTTP 403), bu yüzden tamamen geçerli bir API anahtarı bile Test connection'da 'invalid or unauthorised API key' gösteriyor ve metin özellikleri çalışmıyordu. Uygulama artık her Groq isteğiyle standart bir tarayıcı User-Agent'ı gönderiyor; anahtarın geçerliyse bağlantı artık kuruluyor. Anahtarını değiştirmene gerek yok. / Fixes Groq being blocked by Cloudflare ('error code: 1010'): Groq's servers sit behind Cloudflare, which was rejecting the app's requests based on their signature (HTTP 403), so even a perfectly valid API key showed 'invalid or unauthorised API key' on Test connection and the text features could not run. The app now sends a standard browser User-Agent with every Groq request; if your key is valid, the connection now goes through. No need to change your key.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.32/TraXcript-Setup-0.9.32.exe",
+  "sha256": "5a08f475ecd9f5ca85cdfaeb1291cc1c0767e91a297296779f20fab6029f8bf6",
+  "notes": "Groq 'model yok' hatası düzeltildi: Groq eski varsayılan modeli emekliye ayırdığı için her metin üretimi 'model yok ya da erişiminiz yok' hatası veriyordu. Varsayılan artık güncel bir Groq modeli (GPT-OSS 120B), model listesi bugünkü modellerle yenilendi (Türkçe için çok iyi olan bir Qwen seçeneği dahil) ve emekliye ayrılmış bir modele işaret eden kayıtlı seçim otomatik düzeltiliyor. GROQ kartı artık token/istek sayısı yerine kullanımını yüzde olarak gösteriyor. Ayrıca Okunur Metin ve Konular ayar kartındaki kırpılma düzeltildi. / Fixes the Groq 'model does not exist' error: Groq retired the old default model, so every text run failed with 'the model does not exist or you do not have access to it'. The default is now a current Groq model (GPT-OSS 120B), the model list is refreshed with today's models (including a Qwen option that's great for Turkish), and a stored choice pointing at a retired model is healed automatically. The GROQ card now shows usage as a percentage instead of raw token/request counts. The clipped settings card on the Readable Text and Topics tabs is also fixed.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-29T05:13:34Z"
+  "released_at": "2026-12-29T09:58:41Z"
 }
