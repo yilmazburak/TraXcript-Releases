@@ -1,9 +1,9 @@
 {
-  "version": "0.9.28",
+  "version": "0.9.29",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.28/TraXcript-Setup-0.9.28.exe",
-  "sha256": "cecb504dd432dc88a3d44db961f1cff2ff036515c4dfe00eaa4f795e2d9c47bc",
-  "notes": "Mükerrer satır onarımı yeniden güvenilir: artık tespit edilen her tekrar döngüsü kaldırılıyor. Aynı satır art arda yalnızca iki kez bile geçse, ya da tek bir altyazının içindeki aynı ifade üst üste üretilse, o ses yeniden okunup gerçekte söylenene indirgeniyor. Normal kelime ikilemesi ('çok çok' gibi) olduğu gibi bırakılıyor. Ayar gerektirmez, transkripsiyon hızı etkilenmez. / The repeated-line repair is reliable again: every detected repetition loop is now removed. Whenever the same line — even just twice in a row — or the same phrase inside one caption is emitted over and over, it is re-read from the audio and collapsed to what was actually said. Ordinary word doubling (like 'çok çok') is left untouched. Nothing to configure, transcription speed is unaffected.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.29/TraXcript-Setup-0.9.29.exe",
+  "sha256": "dc1804e3a506b7298c6d7027d65f79d9bfa8a21b4966ef85f8da845c4b899e1b",
+  "notes": "Metin özellikleri (Okunur Metin, Konular) artık yalnızca Groq'ta çalışıyor: Model Yöneticisi'nden girdiğiniz kendi API anahtarınızla. İyi çalışmayan çevrimdışı yerel model ve ayrı cihaz-içi çeviri modeli kaldırıldı — artık gigabaytlarca indirme, VRAM uyarısı veya model/cihaz seçimi yok; her sekmede kalan tek seçim çıktı dili. Konuşmadan yazıya kısmı değişmedi: Whisper hâlâ yerel olarak GPU'nuzda çalışır. / The text features (Readable, Topics) now run only on Groq, with your own API key set in the Models Manager. The offline local model and the separate on-device translation model — which never worked well — have been removed: no more multi-gigabyte downloads, VRAM warnings, or model/device pickers; the only choice left per tab is the output language. Speech-to-text is unchanged: Whisper still runs locally on your GPU.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-28T20:55:20Z"
+  "released_at": "2026-12-29T03:56:12Z"
 }
