@@ -1,9 +1,9 @@
 {
-  "version": "0.9.30",
+  "version": "0.9.31",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.30/TraXcript-Setup-0.9.30.exe",
-  "sha256": "ae634c250f519a1812f5563a30c6f260e440b2e0e037a232a8ff181461f80f2f",
-  "notes": "Groq bağlantı sorunları artık doğrudan tanılama logundan teşhis edilebilir: bir API anahtarı bağlantı testinden geçemediğinde ya da bir metin üretim çağrısı reddedildiğinde, Groq'un döndürdüğü tam HTTP kodu ve ham cevap loga yazılır — böylece yanlış/süresi dolmuş bir anahtar ile engellenmiş bir bağlantı ayırt edilebilir. Anahtar logga asla yazılmaz; yalnızca güvenli bir parmak izi (uzunluk ve 'gsk_' biçimi) kaydedilir. Logu Hakkında → Tanılama'dan açabilirsiniz. / Groq connection problems are now diagnosable straight from the diagnostic log: when an API key fails the connection test or a text generation call is rejected, Groq's exact HTTP status and raw response are logged — so a wrong/expired key can be told apart from a blocked connection. The key is never written to the log; only a safe fingerprint (its length and 'gsk_' shape) is recorded. Open the log from About → Diagnostics.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.31/TraXcript-Setup-0.9.31.exe",
+  "sha256": "5b37c5073e563c8739562efd5fa24cf1dde6ad806002a27aaad566375aa8fd13",
+  "notes": "Groq'un Cloudflare tarafından engellenmesi ('error code: 1010') düzeltildi: Groq sunucuları Cloudflare'in arkasında ve istekleri imzasına göre reddediyordu (HTTP 403), bu yüzden tamamen geçerli bir API anahtarı bile Test connection'da 'invalid or unauthorised API key' gösteriyor ve metin özellikleri çalışmıyordu. Uygulama artık her Groq isteğiyle standart bir tarayıcı User-Agent'ı gönderiyor; anahtarın geçerliyse bağlantı artık kuruluyor. Anahtarını değiştirmene gerek yok. / Fixes Groq being blocked by Cloudflare ('error code: 1010'): Groq's servers sit behind Cloudflare, which was rejecting the app's requests based on their signature (HTTP 403), so even a perfectly valid API key showed 'invalid or unauthorised API key' on Test connection and the text features could not run. The app now sends a standard browser User-Agent with every Groq request; if your key is valid, the connection now goes through. No need to change your key.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-29T04:46:46Z"
+  "released_at": "2026-12-29T05:13:34Z"
 }
