@@ -1,9 +1,9 @@
 {
-  "version": "0.9.36",
+  "version": "0.9.37",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.36/TraXcript-Setup-0.9.36.exe",
-  "sha256": "0daa1ddf990fa0108f78cb43789eb406cff96741acd4808d624e2fe319c029c8",
-  "notes": "Duraklatıldığında model artık MODELS kartında 'beklemede' ışığıyla görünür kalıyor (yüklü ve sürdürmeye hazır; tamamen durdurmak yine VRAM/RAM'i boşaltır). Duraklamadan sürdürürken artık transkript silinip tüm önbellek yeniden yüklenmiyor — ekrandaki transkript korunuyor, yalnızca yeni içerik ekleniyor. Güç düğmesi yeniden tasarlandı: vektör olarak çiziliyor (pikselleşme yok), halesi yumuşak nefes alıyor ve kapatmak için basılı tutunca butonu dolduran radar tarzı bir süpürme beliriyor; basılı tutma süresi 1,5 saniye. / While paused the model now stays visible on a 'standby' light in the MODELS card (loaded and ready to resume; stopping still frees VRAM/RAM). Resuming from pause no longer clears the transcript and reloads every cached clip — what is on screen is kept and only new content is appended. The power button was redesigned: crisp vector graphics (no pixelation), a smoothly breathing halo, and a radar-style sweep that fills the button when you hold to stop; the hold is now 1.5 seconds.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.37/TraXcript-Setup-0.9.37.exe",
+  "sha256": "c882332ad3a3567fd0c50a01b240939c3c45112afda900d5163e8ff98709470b",
+  "notes": "Güç düğmesinin içindeki orijinal güç ikonu geri geldi (net, vektör). Model ışığı artık güç düğmesinin halesi gibi: yumuşak bir halenin altında sönük↔yanık nefes alan içi dolu bir LED (çalışıyor yeşil, beklemede amber). GPU ve CPU kartları cihaz adlarına sığıyor: tam ad ('NVIDIA GeForce RTX 5080', 'Intel(R) Core(TM) i7-14700K · 14C / 20T') artık kesilmeden kendi satırında görünüyor. MODELS kartındaki 'ASR' rozeti mavi 'GPU gibi' rozete dönüştü ve üstüne gelince açılımı görünüyor; güç düğmesi ipuçları 'DURUM - Eylem | Eylem' biçiminde. / The original power icon is back inside the button (crisp vector). The model light now matches the power button's halo: a solid LED breathing dim↔lit under a soft halo (green running, amber paused). GPU and CPU cards fit their device names: the full name now wraps on its own line instead of being truncated. The MODELS 'ASR' chip became a blue 'GPU-style' pill that spells itself out on hover; power button tooltips read as 'STATE - Action | Action'.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-31T08:00:39Z"
+  "released_at": "2026-12-31T12:50:57Z"
 }
