@@ -1,9 +1,9 @@
 {
-  "version": "0.9.33",
+  "version": "0.9.34",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.33/TraXcript-Setup-0.9.33.exe",
-  "sha256": "926119ed83efb44237432043c923e45f6fbbfab087ddb33f1487a1a6ada6edaf",
-  "notes": "TraXcript artık yalnızca transkripsiyona odaklanıyor: Okunur Metin, Konular ve Analiz sekmeleri — ve arkalarındaki her şey — kaldırıldı. Ana görünüm yeniden tek bir zaman kodlu transkript: klasörü izle, klipleri canlı transkript et, düzenle ve dışa aktar. Kurulacak fazladan bir şey yok (API anahtarı yok, metin üretim arka ucu yok); ana ray daha sade ve hiçbir şey GPU için transkripsiyonla yarışmıyor. Transkriptleriniz ve dışa aktarmalarınız aynen önceki gibi çalışıyor. / TraXcript now focuses purely on transcription: the Readable Text, Topics and Analysis tabs — and everything behind them — have been removed. The main view is a single timecoded transcript again: watch a folder, transcribe clips live, edit, and export. Nothing extra to set up (no API key, no text-generation backend); the home rail is leaner and nothing competes with transcription for the GPU. Your transcripts and exports work exactly as before.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.34/TraXcript-Setup-0.9.34.exe",
+  "sha256": "9b4d16e522d9605e1b7cfbbaa0a921a777ba1ab2561abd812e657d2564667551",
+  "notes": "Transkript görünümünde küçük bir arayüz düzenlemesi: Ray'ın altındaki güç düğmesi artık her ekranda görünür ve transkripsiyonu başlatıp durdurmanın tek yeri. Transkriptin sağ üstündeki küçük aç/kapa anahtarı kaldırıldı (yerini ray'daki güç düğmesi aldı) ve arama çubuğu yalnızca motor çalışırken görünüyor. Motor durmuşken 'Zaman Kodlu transkript' kurulum kartı görünümün ortasında duruyor. / A small UI tidy-up around the transcript view: the power button at the bottom of the rail is now always visible and is the single place to start and stop transcription, on every screen. The little on/off switch in the top-right of the transcript is gone (the rail power button replaces it), and the search bar only appears once the engine is running. While the engine is stopped, the 'Timecoded transcript' setup card sits centred in the view.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-29T13:20:10Z"
+  "released_at": "2026-12-31T05:01:49Z"
 }
