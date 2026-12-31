@@ -1,9 +1,9 @@
 {
-  "version": "0.9.34",
+  "version": "0.9.35",
   "mandatory": true,
-  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.34/TraXcript-Setup-0.9.34.exe",
-  "sha256": "9b4d16e522d9605e1b7cfbbaa0a921a777ba1ab2561abd812e657d2564667551",
-  "notes": "Transkript görünümünde küçük bir arayüz düzenlemesi: Ray'ın altındaki güç düğmesi artık her ekranda görünür ve transkripsiyonu başlatıp durdurmanın tek yeri. Transkriptin sağ üstündeki küçük aç/kapa anahtarı kaldırıldı (yerini ray'daki güç düğmesi aldı) ve arama çubuğu yalnızca motor çalışırken görünüyor. Motor durmuşken 'Zaman Kodlu transkript' kurulum kartı görünümün ortasında duruyor. / A small UI tidy-up around the transcript view: the power button at the bottom of the rail is now always visible and is the single place to start and stop transcription, on every screen. The little on/off switch in the top-right of the transcript is gone (the rail power button replaces it), and the search bar only appears once the engine is running. While the engine is stopped, the 'Timecoded transcript' setup card sits centred in the view.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
+  "installer_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/download/v0.9.35/TraXcript-Setup-0.9.35.exe",
+  "sha256": "ca0004d004cef35d00f18e096954c94e16fa68e7ffdb5bbb75b0a285b38fc026",
+  "notes": "Ray'daki motor güç düğmesi artık üç kademeli: tek tıkla kapalı → çalışıyor, tekrar tıkla duraklat, duraklatılmışken tıkla sürdür; motoru tamamen durdurmak için düğmeyi iki saniye basılı tut. Duraklatıldığında model VRAM/RAM'de yüklü kalır (sürdürme anında, yalnızca tarama ve transkript durur); durdurmak modeli bellekten atıp VRAM, RAM ve CPU'yu rahatlatır. Düğme durumu renkle gösterir — kapalı kırmızı, duraklat/yükleniyor amber, çalışıyor yeşil — ve durum renginde nabız atan ince bir kenarlık taşır; basılı tutarak durdurma bu kenarlığı doldurur. / The rail engine power button now has three states: one click goes off → running, another pauses, and a click while paused resumes; press and hold for two seconds to stop the engine completely. Pausing keeps the model warm in VRAM/RAM (resuming is instant; only folder watching and transcription are halted), while stopping unloads the model and frees VRAM, RAM and CPU. The button shows its state in colour — red off, amber paused/loading, green running — with a thin pulsing border in the state colour that the two-second hold fills as it builds.\nDeğişiklikler / What changed: https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
   "notes_url": "https://github.com/yilmazburak/TraXcript-Releases/releases/latest",
-  "released_at": "2026-12-31T05:01:49Z"
+  "released_at": "2026-12-31T05:58:59Z"
 }
